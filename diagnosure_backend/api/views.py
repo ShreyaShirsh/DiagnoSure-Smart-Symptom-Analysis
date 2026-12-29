@@ -3,6 +3,7 @@
 Endpoint map (matches the frontend fetch calls):
   POST   /api/user/                 register a user
   POST   /api/login/                authenticate, return public user data + token
+  POST   /api/password/             change password, return a new token          [token]
   POST   /api/analyze/              run the disease-determination engine
   GET    /api/reports/<user_id>/    list a user's saved reports (history/diet)   [token]
   GET    /api/family/?user_id=..    list family members                          [token]
@@ -67,6 +68,35 @@ def login_user(request):
         return Response({"error": "Invalid email or password."},
                         status=status.HTTP_401_UNAUTHORIZED)
     return Response({"user": PublicUserSerializer(user).data, "token": issue_token(user)})
+
+
+MIN_PASSWORD_LENGTH = 8
+
+
+@api_view(["POST"])
+def change_password(request):
+    """Change the logged-in user's password.
+
+    Needs the current password. Returns a fresh token; tokens issued before
+    the change stop working, which signs out other sessions.
+    """
+    user = user_from_request(request)
+    if user is None:
+        return _unauthorized()
+    current = request.data.get("current_password") or ""
+    new = request.data.get("new_password") or ""
+    if not user.check_password(current):
+        return Response({"error": "Current password is incorrect."},
+                        status=status.HTTP_400_BAD_REQUEST)
+    if len(new) < MIN_PASSWORD_LENGTH:
+        return Response({"error": f"New password must be at least {MIN_PASSWORD_LENGTH} characters."},
+                        status=status.HTTP_400_BAD_REQUEST)
+    if new == current:
+        return Response({"error": "New password must be different from the current one."},
+                        status=status.HTTP_400_BAD_REQUEST)
+    user.set_password(new)
+    user.save(update_fields=["password"])
+    return Response({"message": "Password updated.", "token": issue_token(user)})
 
 
 # ---------------------------------------------------------------------------

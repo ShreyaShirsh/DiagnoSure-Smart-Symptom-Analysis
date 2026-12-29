@@ -61,6 +61,20 @@ class EngineTests(TestCase):
         self.assertNotIn("joint pain", dengue["matched_symptoms"])
         self.assertNotIn("muscle pain", dengue["matched_symptoms"])
 
+    def test_one_shared_word_is_not_a_match(self):
+        uti = self.top("burning when I pee and there is blood in my urine")[0]
+        self.assertEqual(uti["disease"], "Urinary Tract Infection (UTI)")
+        self.assertIn("burning urination", uti["matched_symptoms"])
+        self.assertNotIn("cloudy urine", uti["matched_symptoms"])
+        self.assertIn("blood in urine", uti["red_flags_detected"])
+
+    def test_everyday_word_forms_still_match(self):
+        covid = self.top("lost my sense of taste and smell")[0]
+        self.assertEqual(covid["disease"], "COVID-19")
+        self.assertIn("loss of taste", covid["matched_symptoms"])
+        asthma = self.top("short of breath and wheezing")
+        self.assertIn("shortness of breath", next(r for r in asthma if r["disease"] == "Asthma")["matched_symptoms"])
+
     def test_risk_rises_with_severity_and_duration(self):
         q = "runny nose sneezing sore throat"
         risk = lambda **kw: self.engine.diagnose(q, top_k=1, **kw)[0]["risk"]
@@ -142,6 +156,28 @@ class APITests(TestCase):
     def post(self, url, data, **headers):
         return self.client.post(url, data, content_type="application/json", **headers)
 
+    def test_change_password(self):
+        old_headers = self.auth(self.alice)
+        url = "/api/password/"
+        self.assertEqual(self.post(url, {"current_password": "pw-123456", "new_password": "new-pass-99"}).status_code, 401)
+        r = self.post(url, {"current_password": "wrong", "new_password": "new-pass-99"}, **old_headers)
+        self.assertEqual(r.status_code, 400)
+        self.assertIn("incorrect", r.json()["error"])
+        self.assertEqual(self.post(url, {"current_password": "pw-123456", "new_password": "short"}, **old_headers).status_code, 400)
+        self.assertEqual(self.post(url, {"current_password": "pw-123456", "new_password": "pw-123456"}, **old_headers).status_code, 400)
+
+        r = self.post(url, {"current_password": "pw-123456", "new_password": "new-pass-99"}, **old_headers)
+        self.assertEqual(r.status_code, 200)
+        new_token = r.json()["token"]
+        # Old password no longer logs in, the new one does.
+        self.assertEqual(self.post("/api/login/", {"email": "alice@example.test", "password": "pw-123456"}).status_code, 401)
+        self.assertEqual(self.post("/api/login/", {"email": "alice@example.test", "password": "new-pass-99"}).status_code, 200)
+        # Tokens issued before the change are signed out; the new token works.
+        self.assertEqual(self.client.get(f"/api/reports/{self.alice.id}/", **old_headers).status_code, 401)
+        self.assertEqual(self.client.get(f"/api/reports/{self.alice.id}/", HTTP_AUTHORIZATION="Bearer " + new_token).status_code, 200)
+        # Bob is unaffected.
+        self.assertEqual(self.client.get(f"/api/reports/{self.bob.id}/", **self.auth(self.bob)).status_code, 200)
+
     def test_register_and_login_returns_a_token(self):
         r = self.post("/api/user/", {"name": "Cara", "email": "cara@example.test", "password": "pw-123456"})
         self.assertEqual(r.status_code, 201)
@@ -211,6 +247,6 @@ class APITests(TestCase):
         self.assertNotEqual(results[1]["description"], "LLM text. Please see a doctor.")
 
     def test_frontend_pages_are_served(self):
-        for page in ("/", "/login.html", "/history.html", "/common.js"):
+        for page in ("/", "/login.html", "/history.html", "/account.html", "/common.js", "/theme.js", "/theme.css"):
             with self.subTest(page=page):
                 self.assertEqual(self.client.get(page).status_code, 200)

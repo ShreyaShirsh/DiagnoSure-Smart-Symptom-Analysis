@@ -74,6 +74,8 @@
         .action-danger:hover { background: var(--danger); color: white; }
     </style>
     <script src="common.js"></script>
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js"></script>
 </head>
 <body>
     <header class="header">
@@ -120,7 +122,7 @@
                 <input type="number" id="fmAge" placeholder="Age" style="padding:12px; border:1px solid #ddd; border-radius:10px;">
                 <div style="display:flex; gap:10px; margin-top:10px;">
                     <button onclick="saveFamilyMember()" style="padding:12px; background:var(--primary); color:white; border:none; border-radius:10px; flex:1; cursor:pointer; font-weight:bold;">Save</button>
-                    <button onclick="document.getElementById('addMemberModal').style.display='none'" style="padding:12px; background:#f0f0f0; color:#333; border:none; border-radius:10px; flex:1; cursor:pointer;">Cancel</button>
+                    <button onclick="document.getElementById('addMemberModal').style.display='none'" class="btn-muted" style="padding:12px; background:#f0f0f0; color:#333; border:none; border-radius:10px; flex:1; cursor:pointer;">Cancel</button>
                 </div>
             </div>
         </div>

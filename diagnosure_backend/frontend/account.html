@@ -297,7 +297,107 @@
         .btn-sub:hover {
             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
         }
+
+        .panel[hidden] {
+            display: none;
+        }
+
+        .form-hint {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        .form-message {
+            margin-top: 15px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .form-message.error {
+            color: var(--danger);
+        }
+
+        .form-message.success {
+            color: #2E7D32;
+        }
+
+        html[data-theme="dark"] .form-message.success {
+            color: #66BB6A;
+        }
+
+        /* Preferences */
+        .settings-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 10px 0;
+        }
+
+        .settings-row h4 {
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .settings-row p {
+            color: var(--text-light);
+            font-size: 14px;
+        }
+
+        .switch {
+            position: relative;
+            width: 52px;
+            height: 30px;
+            flex-shrink: 0;
+        }
+
+        .switch input {
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            margin: 0;
+            cursor: pointer;
+            z-index: 1;
+        }
+
+        .switch .track {
+            position: absolute;
+            inset: 0;
+            background: #CED4DA;
+            border-radius: 30px;
+            transition: 0.25s;
+        }
+
+        .switch .track::before {
+            content: "";
+            position: absolute;
+            width: 24px;
+            height: 24px;
+            left: 3px;
+            top: 3px;
+            background: white;
+            border-radius: 50%;
+            transition: 0.25s;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .switch input:checked + .track {
+            background: var(--primary);
+        }
+
+        .switch input:checked + .track::before {
+            transform: translateX(22px);
+        }
+
+        .switch input:focus-visible + .track {
+            outline: 3px solid rgba(0, 102, 204, 0.4);
+            outline-offset: 2px;
+        }
     </style>
+    <link rel="stylesheet" href="theme.css">
+    <script src="common.js"></script>
+    <script src="theme.js"></script>
 </head>
 
 <body>
@@ -331,10 +431,10 @@
             </div>
 
             <nav class="side-nav">
-                <a href="#" class="active">👤 Personal Details</a>
-                <a href="#">🔒 Security</a>
-                <a href="#">⚙️ Preferences</a>
-                <a href="#" class="logout" onclick="logout()">⛔ Log Out</a>
+                <a href="#details" class="active" data-panel="details">👤 Personal Details</a>
+                <a href="#security" data-panel="security">🔒 Security</a>
+                <a href="#preferences" data-panel="preferences">⚙️ Preferences</a>
+                <a href="#" class="logout" onclick="event.preventDefault(); logout()">⛔ Log Out</a>
             </nav>
         </aside>
 
@@ -342,7 +442,7 @@
         <main class="content-area">
 
 
-            <div class="card">
+            <div class="card panel" id="panel-details">
                 <h3>Personal Details</h3>
                 <form onsubmit="event.preventDefault(); alert('Profile successfully updated!');">
                     <div class="form-row">
@@ -368,6 +468,41 @@
                 </form>
             </div>
 
+            <div class="card panel" id="panel-security" hidden>
+                <h3>Change Password</h3>
+                <form id="passwordForm" novalidate>
+                    <div class="form-group">
+                        <label for="currentPassword">Current Password</label>
+                        <input type="password" id="currentPassword" autocomplete="current-password" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="newPassword">New Password</label>
+                        <input type="password" id="newPassword" autocomplete="new-password" minlength="8" required>
+                        <span class="form-hint">At least 8 characters.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="confirmPassword">Confirm New Password</label>
+                        <input type="password" id="confirmPassword" autocomplete="new-password" minlength="8" required>
+                    </div>
+                    <button type="submit" class="btn" id="passwordSubmit" style="margin-top: 10px;">Update Password</button>
+                    <p class="form-message" id="passwordMessage" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <div class="card panel" id="panel-preferences" hidden>
+                <h3>Preferences</h3>
+                <div class="settings-row">
+                    <div>
+                        <h4 id="darkModeLabel">Dark Mode</h4>
+                        <p>Use a dark theme across DiagnoSure on this device.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="darkModeToggle" role="switch" aria-labelledby="darkModeLabel">
+                        <span class="track"></span>
+                    </label>
+                </div>
+            </div>
+
         </main>
     </div>
 
@@ -378,7 +513,74 @@
             window.location.href = 'diagnosure_final.html';
         }
 
+        // Sidebar: show one panel at a time. The URL hash keeps the tab on reload.
+        function showPanel(name) {
+            if (!document.getElementById('panel-' + name)) name = 'details';
+            document.querySelectorAll('.panel').forEach(p => { p.hidden = p.id !== 'panel-' + name; });
+            document.querySelectorAll('.side-nav a[data-panel]').forEach(a => {
+                a.classList.toggle('active', a.dataset.panel === name);
+            });
+        }
+
+        function setPasswordMessage(text, kind) {
+            const el = document.getElementById('passwordMessage');
+            el.textContent = text;
+            el.className = 'form-message ' + (kind || '');
+        }
+
+        async function changePassword(event) {
+            event.preventDefault();
+            const current = document.getElementById('currentPassword').value;
+            const next = document.getElementById('newPassword').value;
+            const confirm = document.getElementById('confirmPassword').value;
+
+            if (!current || !next || !confirm) return setPasswordMessage('Please fill in all three fields.', 'error');
+            if (next.length < 8) return setPasswordMessage('New password must be at least 8 characters.', 'error');
+            if (next !== confirm) return setPasswordMessage('New passwords do not match.', 'error');
+            if (next === current) return setPasswordMessage('New password must be different from the current one.', 'error');
+
+            const button = document.getElementById('passwordSubmit');
+            button.disabled = true;
+            setPasswordMessage('Updating...', '');
+            try {
+                const response = await authFetch('/api/password/', {
+                    method: 'POST',
+                    body: JSON.stringify({ current_password: current, new_password: next })
+                });
+                const data = await response.json().catch(() => ({}));
+                if (!response.ok) {
+                    setPasswordMessage(data.error || 'Could not update password.', 'error');
+                    return;
+                }
+                // The old token stops working after a password change, so keep the new one.
+                const userData = getUserData();
+                userData.token = data.token;
+                localStorage.setItem('userData', JSON.stringify(userData));
+                document.getElementById('passwordForm').reset();
+                setPasswordMessage('Password updated. Other devices have been signed out.', 'success');
+            } catch (err) {
+                if (err.message !== 'Session expired') setPasswordMessage('Could not reach the server. Please try again.', 'error');
+            } finally {
+                button.disabled = false;
+            }
+        }
+
         document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.side-nav a[data-panel]').forEach(a => {
+                a.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    history.replaceState(null, '', '#' + a.dataset.panel);
+                    showPanel(a.dataset.panel);
+                });
+            });
+            showPanel(location.hash.slice(1));
+
+            document.getElementById('passwordForm').addEventListener('submit', changePassword);
+
+            const toggle = document.getElementById('darkModeToggle');
+            toggle.checked = getTheme() === 'dark';
+            toggle.addEventListener('change', () => setTheme(toggle.checked ? 'dark' : 'light'));
+
             const userDataRaw = localStorage.getItem('userData');
             if (userDataRaw) {
                 try {

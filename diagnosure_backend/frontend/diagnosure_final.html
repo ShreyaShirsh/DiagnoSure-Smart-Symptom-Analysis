@@ -762,6 +762,9 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
     <script src="script.js"></script>
+    <script src="common.js"></script>
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js"></script>
 </head>
 
 <body>
@@ -865,7 +868,7 @@
                 <div class="feature-card flip-in">
                     <div class="feature-icon">🩺</div>
                     <h3>AI Analysis</h3>
-                    <p>Advanced neural networks process your symptoms in milliseconds with 95% accuracy.</p>
+                    <p>Semantic search compares your description with known conditions in milliseconds and explains each match.</p>
                 </div>
                 <div class="feature-card flip-in">
                     <div class="feature-icon">⚡</div>
@@ -1441,6 +1444,7 @@
                                 item.appendChild(badge);
                                 matchesList.appendChild(item);
                             });
+                            showRiskPanel(topMatches[0]);
 
                             document.getElementById("resultDescription").textContent = topMatches[0].description || "";
 

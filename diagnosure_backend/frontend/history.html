@@ -82,6 +82,9 @@
         .btn-download:hover { background: var(--primary); color: white; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,102,204,0.15); }
 
     </style>
+    <script src="common.js"></script>
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js"></script>
 </head>
 <body>
 
@@ -134,7 +137,7 @@
             }
 
             try {
-                const response = await fetch(`/api/reports/${userDataObj.id}/`);
+                const response = await authFetch(`/api/reports/${userDataObj.id}/`);
                 if (!response.ok) throw new Error("Failed to load");
                 
                 const reports = await response.json();
@@ -149,9 +152,9 @@
                 
                 reports.forEach(report => {
                     let badgeClass = "mild";
-                    let severityLabel = "Mild Symptoms";
-                    if (report.risk.toLowerCase() === "moderate") { badgeClass = "moderate"; severityLabel = "Moderate Symptoms"; }
-                    if (report.risk.toLowerCase() === "high" || report.risk.toLowerCase() === "severe") { badgeClass = "severe"; severityLabel = "Severe Symptoms"; }
+                    let severityLabel = "Low Risk";
+                    if (report.risk.toLowerCase() === "moderate") { badgeClass = "moderate"; severityLabel = "Moderate Risk"; }
+                    if (report.risk.toLowerCase() === "high" || report.risk.toLowerCase() === "severe") { badgeClass = "severe"; severityLabel = "High Risk"; }
                     
                     const el = document.createElement('div');
                     el.className = 'history-item';
@@ -171,7 +174,7 @@
                                 <div class="history-meta">
                                     <span>📅 ${report.created_at}</span>
                                     <span>•</span>
-                                    <span>Patient: ${userDataObj.name}</span>
+                                    <span>Patient: ${escapeHtml(report.patient_name || userDataObj.name)}</span>
                                     <span>•</span>
                                     <span class="badge ${badgeClass}">${severityLabel}</span>
                                 </div>
@@ -202,7 +205,7 @@
             const { jsPDF } = window.jspdf;
             const doc = new jsPDF();
             const userDataObj = JSON.parse(localStorage.getItem('userData') || '{}');
-            const patientName = userDataObj.name || "Patient";
+            const patientName = report.patient_name || userDataObj.name || "Patient";
 
             doc.setFontSize(22);
             doc.text("DiagnoSure Medical Report", 105, 20, null, null, "center");

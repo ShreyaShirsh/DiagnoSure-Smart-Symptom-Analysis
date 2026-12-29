@@ -1,0 +1,138 @@
+/* Dark mode for DiagnoSure. Every rule is scoped to html[data-theme="dark"],
+   which theme.js sets, so light mode is exactly the original design. The
+   selector outranks each page's own :root and class rules. */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+    --primary: #3D8EF0;
+    --primary-dark: #2F7DDB;
+    --text: #E6E9EF;
+    --text-light: #A3ABB8;
+    --bg: #0F141B;
+    --bg-card: #18202A;
+    --bg-secondary: #141B24;
+    --dm-surface: #18202A;
+    --dm-raised: #202A36;
+    --dm-border: #2C3744;
+    --dm-tint: #1C2B3E;
+    --ring-track: #2C3744;
+}
+
+html[data-theme="dark"] body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* Surfaces that were hard-coded white */
+html[data-theme="dark"] .header,
+html[data-theme="dark"] .features,
+html[data-theme="dark"] .assessment-form-container,
+html[data-theme="dark"] .loading-progress,
+html[data-theme="dark"] .plan-wrapper,
+html[data-theme="dark"] .stat-box,
+html[data-theme="dark"] .progress-inner {
+    background: var(--dm-surface);
+    color: var(--text);
+}
+
+html[data-theme="dark"] .header {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+/* Login and register backgrounds */
+html[data-theme="dark"] body.auth-page {
+    background: linear-gradient(135deg, #0F141B 0%, #13243A 100%);
+}
+
+html[data-theme="dark"] .auth-card {
+    background: rgba(24, 32, 42, 0.92);
+    border-color: var(--dm-border);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Light blue tints (icons, active nav, badges) */
+html[data-theme="dark"] .card-icon,
+html[data-theme="dark"] .feature-icon,
+html[data-theme="dark"] .section-badge,
+html[data-theme="dark"] .history-icon,
+html[data-theme="dark"] .member-avatar,
+html[data-theme="dark"] .date-badge,
+html[data-theme="dark"] .action-primary,
+html[data-theme="dark"] .avatar-large,
+html[data-theme="dark"] .side-nav a:hover,
+html[data-theme="dark"] .side-nav a.active,
+html[data-theme="dark"] .meal-items li:hover,
+html[data-theme="dark"] .severity-option:hover,
+html[data-theme="dark"] .severity-option:has(input:checked) {
+    background: var(--dm-tint);
+}
+
+html[data-theme="dark"] .side-nav a.logout:hover,
+html[data-theme="dark"] .action-danger {
+    background: #3A1F24;
+}
+
+/* Form fields */
+html[data-theme="dark"] input,
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+    background: var(--dm-raised);
+    color: var(--text);
+    border-color: var(--dm-border) !important;
+}
+
+html[data-theme="dark"] input:disabled {
+    background: var(--bg-secondary) !important;
+    color: var(--text-light);
+}
+
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+    color: #7D8794;
+}
+
+html[data-theme="dark"] input:focus,
+html[data-theme="dark"] select:focus,
+html[data-theme="dark"] textarea:focus {
+    border-color: var(--primary) !important;
+    background: var(--dm-raised);
+}
+
+html[data-theme="dark"] .severity-option {
+    border-color: var(--dm-border);
+}
+
+/* Divider lines */
+html[data-theme="dark"] .card h3,
+html[data-theme="dark"] .profile-summary,
+html[data-theme="dark"] .plan-header,
+html[data-theme="dark"] .history-item,
+html[data-theme="dark"] .member-stats,
+html[data-theme="dark"] .recommendations-list li,
+html[data-theme="dark"] .feature-card,
+html[data-theme="dark"] .settings-row {
+    border-color: var(--dm-border);
+}
+
+html[data-theme="dark"] .bar-bg {
+    background: var(--dm-border);
+}
+
+/* Cards keep a soft edge instead of a light shadow */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .sidebar,
+html[data-theme="dark"] .feature-card {
+    box-shadow: 0 0 0 1px var(--dm-border);
+}
+
+/* Landing page: white button on the blue hero */
+html[data-theme="dark"] .cta-button.primary {
+    background: #FFFFFF;
+    color: #0052A3;
+}
+
+/* Family page "Cancel" button */
+html[data-theme="dark"] .btn-muted {
+    background: var(--dm-raised) !important;
+    color: var(--text) !important;
+}

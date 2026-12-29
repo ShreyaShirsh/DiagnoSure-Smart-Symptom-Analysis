@@ -52,26 +52,27 @@ python manage.py migrate
 python manage.py runserver
 ```
 
-That runs the API at `http://127.0.0.1:8000`. Leave it running, open a second terminal, and serve the frontend:
+That one server runs both the API and the frontend. Go to `http://127.0.0.1:8000/` in your browser, register, log in, and try an assessment. Open the pages through Django like this, not from a separate static server or by double-clicking the HTML files: the pages call the API with relative URLs such as `/api/login/`, so they only work when Django serves them.
+
+To run the tests:
 
 ```
-cd frontend
-python -m http.server 5500
+python manage.py test api
 ```
 
-Now go to `http://127.0.0.1:5500/login.html` in your browser, register, log in, and try an assessment. One small thing to watch: open the frontend through that `http://` address rather than double-clicking the HTML file, otherwise the page can't reach the API.
-
-If you want sharper synonym handling, `pip install sentence-transformers` and the engine picks it up automatically. And if you want the language-model explanation layer, install a LangChain provider, set `DIAGNOSURE_USE_LLM=1`, and add your API key — but it's genuinely optional.
+If you want sharper synonym handling, `pip install sentence-transformers` and the engine picks it up automatically. And if you want the language-model explanation layer, install a LangChain provider (`langchain-openai` or `langchain-anthropic`), set `DIAGNOSURE_USE_LLM=1`, and add your `OPENAI_API_KEY` or `ANTHROPIC_API_KEY` — but it's genuinely optional. It uses `gpt-4o-mini` or `claude-haiku-5-5` by default; set `DIAGNOSURE_LLM_MODEL` to pick another model. If the model call fails, the app logs a warning and shows the knowledge-base text instead.
 
 ## The endpoints
 
 - `POST /api/user/` — register a new account
-- `POST /api/login/` — log in
+- `POST /api/login/` — log in; returns the user and a login token
 - `POST /api/analyze/` — the main one; runs the symptom engine
 - `GET /api/reports/<user_id>/` — a user's saved assessments
 - `GET`, `POST`, `DELETE /api/family/` — manage family members
 
-An analyze request takes your symptoms plus optional severity, duration and medical history, and returns a ranked list where the first item is the strongest match — with the disease, score, risk, description, precautions, diet, and the symptoms that matched.
+Reports and family members need the login token as an `Authorization: Bearer <token>` header, and each user can only see and change their own data. The token is signed with the project's secret key and expires after 7 days. Analyze works without logging in, but it only saves a report to your history when you're logged in.
+
+An analyze request takes your symptoms plus optional severity, duration and medical history, and returns a ranked list where the first item is the strongest match — with the disease, score, risk level, any warning signs (red flags) found, description, precautions, diet, and the symptoms that matched.
 
 ## Adding more conditions
 
@@ -79,7 +80,7 @@ The whole knowledge base lives in one JSON file (`api/engine/knowledge_base.json
 
 ## What I'd do next
 
-A few things are on my list: moving the login over to proper JWT-based authentication, adding a "find nearby healthcare centres" feature based on the specialist each result recommends, saving the embeddings to disk so startup is quicker, and growing the knowledge base with more conditions.
+A few things are on my list: adding a "find nearby healthcare centres" feature based on the specialist each result recommends, saving the embeddings to disk so startup is quicker, and growing the knowledge base with more conditions.
 
 ---
 

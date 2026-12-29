@@ -112,8 +112,25 @@ def _normalise(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
+# Everyday word forms mapped to the word the knowledge base uses, applied to
+# both the user's text and the symptom phrases before they are compared
+# ("I pee a lot" -> urination, "short of breath" -> shortness of breath).
+# Only affects symptom matching; the semantic search sees the original text.
+_WORD_FORMS = {
+    "pee": "urination", "peeing": "urination", "urinate": "urination", "urinating": "urination",
+    "lost": "loss", "losing": "loss", "short": "shortness",
+    "thirsty": "thirst", "tired": "fatigue", "tiredness": "fatigue", "exhausted": "fatigue",
+    "dizzy": "dizziness", "nauseous": "nausea", "vomit": "vomiting", "vomited": "vomiting",
+    "sneeze": "sneezing", "sneezes": "sneezing", "coughing": "cough", "coughs": "cough",
+    "headaches": "headache", "rashes": "rash", "itching": "itchy", "itch": "itchy",
+    "aches": "ache", "aching": "ache", "burns": "burning", "feverish": "fever",
+    "bleed": "bleeding", "bleeds": "bleeding", "swollen": "swelling", "sweats": "sweating",
+    "blurry": "blurred",
+}
+
+
 def _tokenise(text):
-    return set(_normalise(text).split())
+    return {_WORD_FORMS.get(t, t) for t in _normalise(text).split()}
 
 
 # Filler / positional words that must not, on their own, count as a symptom or
@@ -122,6 +139,28 @@ _PHRASE_STOPWORDS = {
     "a", "an", "the", "of", "on", "in", "at", "to", "and", "or", "with",
     "both", "one", "two", "side", "sides", "life", "for", "my", "your",
     "is", "are", "when", "very", "some", "any", "feeling", "sensation",
+}
+
+
+# Generic descriptor / body-part words. They are fine as PART of a match, but
+# one of them on its own must not count: otherwise "pain behind my eyes" was
+# reported as matching "joint pain", "muscle pain", "chest pain" and "red eyes".
+_GENERIC_TOKENS = {
+    "pain", "painful", "ache", "aches", "aching", "discomfort", "pressure",
+    "sensitivity", "loss", "high", "low", "mild", "severe", "dry", "itchy",
+    "watery", "red", "eyes", "eye", "chest", "head", "skin", "body", "nose",
+    "throat",
+}
+
+
+# Qualifier words that may be missing from the user's text without changing
+# which symptom it is: "fever" still means "high fever" / "low grade fever",
+# "rash" still means "skin rash". A word NOT in this list carries the meaning
+# ("cloudy" urine, "joint" pain, weight "gain"), so it has to be present.
+_SOFT_QUALIFIERS = {
+    "high", "low", "mild", "severe", "persistent", "prolonged", "dull",
+    "throbbing", "grade", "constant", "sudden", "chronic", "slight", "sharp",
+    "skin", "body", "general", "behind", "around",
 }
 
 
@@ -134,18 +173,26 @@ def _content_tokens(phrase):
 def _phrase_matches(phrase, query_tokens, strict=False):
     """Decide whether a phrase is present in the query tokens.
 
-    strict=False (symptoms): at least half of the content tokens must appear,
-    so 'rash' matches 'skin rash' -- good recall for ranking.
+    strict=False (symptoms): every content token appears, OR at least one
+    specific token appears (not a generic word like 'pain' or 'eyes') and
+    every missing token is only a soft qualifier. So 'rash' matches
+    'skin rash' and 'fever' matches 'high fever', but 'pain' does not match
+    'joint pain' and 'urine' does not match 'cloudy urine'. These matches are
+    shown to the user as the reason for a result, so precision comes first.
     strict=True (red flags): every content token must appear, so a critical
     warning like 'blood in urine' does not fire on 'urine' alone -- high
     precision, because red flags escalate the risk level."""
     content = _content_tokens(phrase)
     if not content:
         return False
-    hits = len(content & query_tokens)
+    hit_tokens = content & query_tokens
+    if hit_tokens == content:
+        return True
     if strict:
-        return hits == len(content)
-    return hits >= max(1, (len(content) + 1) // 2)
+        return False
+    if not (hit_tokens - _GENERIC_TOKENS):
+        return False
+    return (content - hit_tokens) <= _SOFT_QUALIFIERS
 
 
 class DiagnosisEngine:

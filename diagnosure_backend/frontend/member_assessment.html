@@ -112,6 +112,9 @@
         @keyframes rotate { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
         .rotating { animation: rotate 1s linear infinite; }
     </style>
+    <script src="common.js"></script>
+    <link rel="stylesheet" href="theme.css">
+    <script src="theme.js"></script>
 </head>
 <body>
 
@@ -138,7 +141,7 @@
     <div class="main-container">
         <div class="page-header">
             <h1>Premium AI Assessment</h1>
-            <p>Run deeply detailed symptom analyses using our most advanced neural networks with zero restrictions.</p>
+            <p>Describe your symptoms to see the closest matching conditions, a risk level and suggested next steps.</p>
         </div>
 
         <div class="assessment-card">
@@ -231,7 +234,7 @@
                 </div>
                 
                 <div class="result-card">
-                    <h4>AI Suggested Treatment Plan</h4>
+                    <h4>Suggested Precautions</h4>
                     <ul class="recommendations-list" id="resultPrecautions">
                         <li>✓ Rest and heavily hydrate</li>
                         <li>✓ OTC pain relievers (Ibuprofen / Acetaminophen) can alleviate body aches</li>
@@ -294,7 +297,7 @@
                         const userDataObj = JSON.parse(localStorage.getItem('userData') || '{}');
                         
                         try {
-                            const response = await fetch('/api/analyze/', {
+                            const response = await authFetch('/api/analyze/', {
                                 method: 'POST',
                                 headers: { 'Content-Type': 'application/json' },
                                 body: JSON.stringify({ 
@@ -339,6 +342,7 @@
                                 item.appendChild(badge);
                                 matchesList.appendChild(item);
                             });
+                            showRiskPanel(result);
 
                             let desc = result.description;
                             if (!desc || desc.trim() === "") {

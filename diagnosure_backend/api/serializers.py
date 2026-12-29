@@ -37,7 +37,7 @@ class ReportSerializer(serializers.ModelSerializer):
     class Meta:
         model = Report
         fields = [
-            "id", "disease", "disease_name", "score", "risk", "description",
+            "id", "patient_name", "disease", "disease_name", "score", "risk", "description",
             "diet", "specialist", "precautions", "matched_symptoms",
             "input_symptoms", "severity", "duration", "created_at",
         ]

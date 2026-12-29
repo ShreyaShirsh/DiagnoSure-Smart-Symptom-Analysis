@@ -125,6 +125,17 @@ _PHRASE_STOPWORDS = {
 }
 
 
+# Generic descriptor / body-part words. They are fine as PART of a match, but
+# one of them on its own must not count: otherwise "pain behind my eyes" was
+# reported as matching "joint pain", "muscle pain", "chest pain" and "red eyes".
+_GENERIC_TOKENS = {
+    "pain", "painful", "ache", "aches", "aching", "discomfort", "pressure",
+    "sensitivity", "loss", "high", "low", "mild", "severe", "dry", "itchy",
+    "watery", "red", "eyes", "eye", "chest", "head", "skin", "body", "nose",
+    "throat",
+}
+
+
 def _content_tokens(phrase):
     """Meaningful tokens of a phrase: drop stopwords and 1-2 char noise."""
     return {t for t in _tokenise(phrase)
@@ -135,17 +146,23 @@ def _phrase_matches(phrase, query_tokens, strict=False):
     """Decide whether a phrase is present in the query tokens.
 
     strict=False (symptoms): at least half of the content tokens must appear,
-    so 'rash' matches 'skin rash' -- good recall for ranking.
+    and at least one of them must be specific (not a generic word like
+    'pain' or 'eyes'), so 'rash' matches 'skin rash' but 'pain' alone does
+    not match 'joint pain'.
     strict=True (red flags): every content token must appear, so a critical
     warning like 'blood in urine' does not fire on 'urine' alone -- high
     precision, because red flags escalate the risk level."""
     content = _content_tokens(phrase)
     if not content:
         return False
-    hits = len(content & query_tokens)
+    hit_tokens = content & query_tokens
     if strict:
-        return hits == len(content)
-    return hits >= max(1, (len(content) + 1) // 2)
+        return hit_tokens == content
+    if hit_tokens == content:
+        return True
+    if not (hit_tokens - _GENERIC_TOKENS):
+        return False
+    return len(hit_tokens) >= max(1, (len(content) + 1) // 2)
 
 
 class DiagnosisEngine:

@@ -114,7 +114,7 @@
             // Success
             localStorage.setItem("userLoggedIn", "true");
             // data.user comes from login_user API
-            localStorage.setItem("userData", JSON.stringify(data.user)); 
+            localStorage.setItem("userData", JSON.stringify(Object.assign({}, data.user, { token: data.token })));
             window.location.href = "dashboard.html";
 
         } catch (error) {

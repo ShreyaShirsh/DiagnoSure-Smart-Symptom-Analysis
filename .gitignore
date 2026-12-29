@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+# Local database: created by "python manage.py migrate", never committed
+*.sqlite3
+
+# Local secrets
+.env

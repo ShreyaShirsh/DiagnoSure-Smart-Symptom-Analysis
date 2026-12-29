@@ -9,12 +9,23 @@ context (classic Retrieval-Augmented Generation). It is fully gated:
 
   * Disabled unless DIAGNOSURE_USE_LLM=1
   * Needs LangChain + a provider key (OPENAI_API_KEY or ANTHROPIC_API_KEY)
+  * Model can be overridden with DIAGNOSURE_LLM_MODEL
   * Any failure falls back silently to the knowledge-base description
+  * The reply is checked: if it forgets to advise a doctor, the advice is added
 
 Keeping the LLM grounded in retrieved context (not free-generating medical
 claims) is the safety point of RAG and a good thing to explain in a viva.
 """
+import logging
 import os
+
+logger = logging.getLogger(__name__)
+
+DEFAULT_OPENAI_MODEL = "gpt-4o-mini"
+# Current Claude model. Newer Claude models reject a custom temperature, so
+# none is set for Anthropic; the prompt keeps the answer short and factual.
+DEFAULT_ANTHROPIC_MODEL = "claude-haiku-5-5"
+DOCTOR_ADVICE = "Please consult a qualified doctor to confirm this."
 
 
 def _llm_enabled():
@@ -23,14 +34,16 @@ def _llm_enabled():
 
 def _build_llm():
     """Return a LangChain chat model, or None if unavailable."""
+    override = os.environ.get("DIAGNOSURE_LLM_MODEL")
     try:
         if os.environ.get("OPENAI_API_KEY"):
             from langchain_openai import ChatOpenAI
-            return ChatOpenAI(model="gpt-4o-mini", temperature=0.2)
+            return ChatOpenAI(model=override or DEFAULT_OPENAI_MODEL, temperature=0.2)
         if os.environ.get("ANTHROPIC_API_KEY"):
             from langchain_anthropic import ChatAnthropic
-            return ChatAnthropic(model="claude-3-5-haiku-latest", temperature=0.2)
+            return ChatAnthropic(model=override or DEFAULT_ANTHROPIC_MODEL, max_tokens=300)
     except Exception:
+        logger.warning("Could not build the LLM client; using knowledge-base text.", exc_info=True)
         return None
     return None
 
@@ -72,6 +85,14 @@ def generate_explanation(symptoms, disease, description, precautions):
             "description": description,
             "precautions": ", ".join(precautions),
         })
-        return (text or "").strip() or None
     except Exception:
+        # Fall back to the knowledge base, but log why so a retired model or a
+        # bad key is visible in the server output instead of failing silently.
+        logger.warning("LLM explanation failed; using knowledge-base text.", exc_info=True)
         return None
+    text = (text or "").strip()
+    if not text:
+        return None
+    if "doctor" not in text.lower():
+        text = f"{text} {DOCTOR_ADVICE}"
+    return text

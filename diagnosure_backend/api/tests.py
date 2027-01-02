@@ -61,9 +61,32 @@ class EngineTests(TestCase):
         self.assertNotIn("joint pain", dengue["matched_symptoms"])
         self.assertNotIn("muscle pain", dengue["matched_symptoms"])
 
+    def test_everyday_wording_finds_diabetes(self):
+        top = self.top("I pee a lot, always thirsty, blurry vision")[0]
+        self.assertEqual(top["disease"], "Type 2 Diabetes")
+        self.assertIn("frequent urination", top["matched_symptoms"])
+
+    def test_need_to_go_all_the_time_is_frequent_urination(self):
+        top = self.top("burning when I pee and I need to go all the time")[0]
+        self.assertEqual(top["disease"], "Urinary Tract Infection (UTI)")
+        self.assertIn("frequent urination", top["matched_symptoms"])
+        # "burning when I pee" alone is not frequent urination
+        alone = self.top("burning when I pee")[0]
+        self.assertNotIn("frequent urination", alone["matched_symptoms"])
+
+    def test_group_specific_conditions_need_the_group_mentioned(self):
+        names = lambda text: [r["disease"] for r in self.top(text)]
+        self.assertNotIn("Gestational Diabetes", names("I pee a lot, always thirsty, blurry vision"))
+        self.assertEqual(names("I am pregnant, always thirsty and pee a lot")[0], "Gestational Diabetes")
+        self.assertNotIn("Appendicitis in Children", names("severe pain in lower right abdomen, fever, vomiting"))
+        self.assertEqual(names("my child has stomach pain moving to the lower right, vomiting and fever")[0],
+                         "Appendicitis in Children")
+
     def test_one_shared_word_is_not_a_match(self):
-        uti = self.top("burning when I pee and there is blood in my urine")[0]
-        self.assertEqual(uti["disease"], "Urinary Tract Infection (UTI)")
+        # Blood in urine is also a core kidney-stone symptom, so UTI only has
+        # to be among the top 3 here; what matters is which symptoms it matched.
+        results = self.top("burning when I pee and there is blood in my urine")
+        uti = next(r for r in results if r["disease"] == "Urinary Tract Infection (UTI)")
         self.assertIn("burning urination", uti["matched_symptoms"])
         self.assertNotIn("cloudy urine", uti["matched_symptoms"])
         self.assertIn("blood in urine", uti["red_flags_detected"])

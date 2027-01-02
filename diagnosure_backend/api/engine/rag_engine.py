@@ -77,8 +77,12 @@ class _TfidfBackend:
 
     def __init__(self):
         from sklearn.feature_extraction.text import TfidfVectorizer
+        # TF-IDF only knows words that appear in the knowledge base, so map
+        # everyday wording ("I pee a lot", "thirsty") to the knowledge base's
+        # words before vectorising. A sentence-transformer does not need this.
         self.vectorizer = TfidfVectorizer(
-            ngram_range=(1, 2), min_df=1, stop_words="english"
+            ngram_range=(1, 2), min_df=1, stop_words="english",
+            preprocessor=_to_kb_words,
         )
         self._fitted = False
 
@@ -115,7 +119,8 @@ def _normalise(text):
 # Everyday word forms mapped to the word the knowledge base uses, applied to
 # both the user's text and the symptom phrases before they are compared
 # ("I pee a lot" -> urination, "short of breath" -> shortness of breath).
-# Only affects symptom matching; the semantic search sees the original text.
+# Used for symptom matching, and by the TF-IDF search (which only knows the
+# knowledge base's own words); a sentence-transformer sees the original text.
 _WORD_FORMS = {
     "pee": "urination", "peeing": "urination", "urinate": "urination", "urinating": "urination",
     "lost": "loss", "losing": "loss", "short": "shortness",
@@ -125,12 +130,36 @@ _WORD_FORMS = {
     "headaches": "headache", "rashes": "rash", "itching": "itchy", "itch": "itchy",
     "aches": "ache", "aching": "ache", "burns": "burning", "feverish": "fever",
     "bleed": "bleeding", "bleeds": "bleeding", "swollen": "swelling", "sweats": "sweating",
-    "blurry": "blurred",
+    "blurry": "blurred", "hungry": "hunger", "frequently": "frequent",
+    "pregnant": "pregnancy",
 }
 
 
+# Everyday phrases that say how often, rewritten to the knowledge base's
+# wording before single words are mapped: "I pee a lot" is "frequent
+# urination". Matched on normalised text.
+_PHRASE_FORMS = [
+    (re.compile(r"\b(?:pee|peeing|urinate|urinating|urination)\s+(?:a lot|so much|too much|all the time|often|frequently)\b"),
+     "frequent urination"),
+    # "I need to go (to the toilet) all the time"
+    (re.compile(r"\b(?:need|needing|have|having|want|wanting)\s+to\s+(?:go|pee|urinate)"
+                r"(?:\s+to\s+the\s+(?:toilet|bathroom|washroom|loo))?\s+"
+                r"(?:a lot|all the time|often|frequently|so often|again and again)\b"),
+     "frequent urination"),
+]
+
+
+def _to_kb_words(text):
+    """Normalise text and rewrite everyday phrases and word forms into the
+    knowledge base's vocabulary."""
+    text = _normalise(text)
+    for pattern, replacement in _PHRASE_FORMS:
+        text = pattern.sub(replacement, text)
+    return " ".join(_WORD_FORMS.get(t, t) for t in text.split())
+
+
 def _tokenise(text):
-    return {_WORD_FORMS.get(t, t) for t in _normalise(text).split()}
+    return set(_to_kb_words(text).split())
 
 
 # Filler / positional words that must not, on their own, count as a symptom or
@@ -272,8 +301,15 @@ class DiagnosisEngine:
 
         # 2) Hybrid re-rank.
         candidates = []
+        plain_tokens = set(query.split())
         for sim, idx in zip(sims, idxs):
             disease = self.kb[idx]
+            # Conditions only for a group (pregnancy, children) are skipped
+            # unless the description mentions it: otherwise "gestational
+            # diabetes" would compete with type 2 diabetes for every user.
+            requires = disease.get("requires_any")
+            if requires and not (plain_tokens & set(requires)):
+                continue
             sim = max(0.0, float(sim))  # clamp tiny negatives
             overlap, matched_phrases = self._symptom_overlap(query_tokens, idx)
             blended = _W_SEMANTIC * sim + _W_OVERLAP * overlap

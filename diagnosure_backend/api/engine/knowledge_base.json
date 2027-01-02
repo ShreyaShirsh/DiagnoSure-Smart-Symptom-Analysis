@@ -3,264 +3,3252 @@
     "disease": "Common Cold",
     "specialist": "General Physician",
     "base_risk": "low",
-    "symptoms": ["runny nose", "sneezing", "sore throat", "mild cough", "nasal congestion", "low grade fever", "watery eyes"],
+    "symptoms": [
+      "runny nose",
+      "sneezing",
+      "sore throat",
+      "mild cough",
+      "nasal congestion",
+      "low grade fever",
+      "watery eyes"
+    ],
     "symptom_text": "runny nose sneezing sore throat mild cough nasal congestion low grade fever watery eyes mild body ache",
     "red_flags": [],
     "description": "A mild viral infection of the upper respiratory tract. It is self-limiting and usually resolves within a week with rest and fluids.",
-    "precautions": ["Rest and stay hydrated", "Use steam inhalation to relieve congestion", "Take vitamin C rich foods", "Avoid close contact to prevent spreading", "Use saline nasal drops if needed"],
+    "precautions": [
+      "Rest and stay hydrated",
+      "Use steam inhalation to relieve congestion",
+      "Take vitamin C rich foods",
+      "Avoid close contact to prevent spreading",
+      "Use saline nasal drops if needed"
+    ],
     "diet": "Warm fluids like soups and herbal teas, citrus fruits for vitamin C, ginger and honey, and light easily digestible meals."
   },
   {
     "disease": "Influenza (Flu)",
     "specialist": "General Physician",
     "base_risk": "moderate",
-    "symptoms": ["high fever", "body ache", "chills", "fatigue", "dry cough", "headache", "sore throat", "weakness"],
+    "symptoms": [
+      "high fever",
+      "body ache",
+      "chills",
+      "fatigue",
+      "dry cough",
+      "headache",
+      "sore throat",
+      "weakness"
+    ],
     "symptom_text": "high fever body ache chills fatigue dry cough headache sore throat severe weakness sweating",
-    "red_flags": ["difficulty breathing", "chest pain", "persistent high fever"],
+    "red_flags": [
+      "difficulty breathing",
+      "chest pain",
+      "persistent high fever"
+    ],
     "description": "A contagious respiratory illness caused by influenza viruses. Symptoms are more severe than a common cold and come on suddenly.",
-    "precautions": ["Rest completely and stay hydrated", "Take antipyretics for fever such as paracetamol", "Isolate to avoid spreading infection", "Consult a doctor if fever exceeds 3 days", "Get adequate sleep"],
+    "precautions": [
+      "Rest completely and stay hydrated",
+      "Take antipyretics for fever such as paracetamol",
+      "Isolate to avoid spreading infection",
+      "Consult a doctor if fever exceeds 3 days",
+      "Get adequate sleep"
+    ],
     "diet": "Plenty of fluids, broths and soups, soft foods, fruits rich in vitamin C, and avoid heavy oily food until recovery."
   },
   {
     "disease": "Dengue Fever",
     "specialist": "General Physician / Infectious Disease",
     "base_risk": "high",
-    "symptoms": ["high fever", "severe headache", "pain behind eyes", "joint pain", "muscle pain", "skin rash", "nausea", "vomiting"],
+    "symptoms": [
+      "high fever",
+      "severe headache",
+      "pain behind eyes",
+      "joint pain",
+      "muscle pain",
+      "skin rash",
+      "nausea",
+      "vomiting"
+    ],
     "symptom_text": "high fever severe headache pain behind the eyes joint pain muscle pain skin rash nausea vomiting bleeding gums fatigue",
-    "red_flags": ["bleeding gums", "blood in vomit", "severe abdominal pain", "black stools"],
+    "red_flags": [
+      "bleeding gums",
+      "blood in vomit",
+      "severe abdominal pain",
+      "black stools"
+    ],
     "description": "A mosquito-borne viral infection common in tropical regions. It can progress to severe dengue, which is a medical emergency.",
-    "precautions": ["Seek medical care and monitor platelet count", "Stay well hydrated with fluids and ORS", "Take only paracetamol, avoid aspirin and ibuprofen", "Use mosquito repellent and nets", "Watch for warning signs like bleeding"],
+    "precautions": [
+      "Seek medical care and monitor platelet count",
+      "Stay well hydrated with fluids and ORS",
+      "Take only paracetamol, avoid aspirin and ibuprofen",
+      "Use mosquito repellent and nets",
+      "Watch for warning signs like bleeding"
+    ],
     "diet": "Papaya leaf extract (traditionally used), coconut water and ORS for hydration, soft protein-rich foods, and iron-rich foods to support platelets."
   },
   {
     "disease": "Malaria",
     "specialist": "General Physician / Infectious Disease",
     "base_risk": "high",
-    "symptoms": ["fever with chills", "sweating", "headache", "nausea", "vomiting", "muscle pain", "fatigue", "shivering"],
+    "symptoms": [
+      "fever with chills",
+      "sweating",
+      "headache",
+      "nausea",
+      "vomiting",
+      "muscle pain",
+      "fatigue",
+      "shivering"
+    ],
     "symptom_text": "cyclical fever with chills profuse sweating headache nausea vomiting muscle pain fatigue shivering shaking",
-    "red_flags": ["confusion", "seizures", "difficulty breathing", "very high fever"],
+    "red_flags": [
+      "confusion",
+      "seizures",
+      "difficulty breathing",
+      "very high fever"
+    ],
     "description": "A mosquito-borne disease caused by Plasmodium parasites, characterised by cyclical episodes of fever, chills and sweating.",
-    "precautions": ["Get a blood test for malaria parasites promptly", "Complete the full course of prescribed antimalarials", "Stay hydrated and rest", "Use mosquito nets and repellents", "Seek urgent care if confusion or breathlessness occurs"],
+    "precautions": [
+      "Get a blood test for malaria parasites promptly",
+      "Complete the full course of prescribed antimalarials",
+      "Stay hydrated and rest",
+      "Use mosquito nets and repellents",
+      "Seek urgent care if confusion or breathlessness occurs"
+    ],
     "diet": "Plenty of fluids, glucose and fruit juices for energy, easily digestible carbohydrates, and vitamin-rich fruits and vegetables."
   },
   {
     "disease": "COVID-19",
     "specialist": "General Physician / Pulmonologist",
     "base_risk": "moderate",
-    "symptoms": ["fever", "dry cough", "loss of smell", "loss of taste", "fatigue", "shortness of breath", "sore throat", "body ache"],
+    "symptoms": [
+      "fever",
+      "dry cough",
+      "loss of smell",
+      "loss of taste",
+      "fatigue",
+      "shortness of breath",
+      "sore throat",
+      "body ache"
+    ],
     "symptom_text": "fever dry cough loss of smell loss of taste fatigue shortness of breath sore throat body ache headache congestion",
-    "red_flags": ["shortness of breath", "low oxygen", "chest pain", "bluish lips"],
+    "red_flags": [
+      "shortness of breath",
+      "low oxygen",
+      "chest pain",
+      "bluish lips"
+    ],
     "description": "A respiratory illness caused by the SARS-CoV-2 virus. Severity ranges from mild cold-like symptoms to serious breathing difficulty.",
-    "precautions": ["Isolate to prevent transmission", "Monitor oxygen saturation with a pulse oximeter", "Rest and stay hydrated", "Seek care if breathing becomes difficult", "Wear a mask around others"],
+    "precautions": [
+      "Isolate to prevent transmission",
+      "Monitor oxygen saturation with a pulse oximeter",
+      "Rest and stay hydrated",
+      "Seek care if breathing becomes difficult",
+      "Wear a mask around others"
+    ],
     "diet": "Warm fluids, protein-rich foods for recovery, vitamin C and D sources, zinc-rich foods, and plenty of water."
   },
   {
     "disease": "Migraine",
     "specialist": "Neurologist",
     "base_risk": "low",
-    "symptoms": ["throbbing headache", "one sided head pain", "nausea", "light sensitivity", "sound sensitivity", "aura", "visual disturbance"],
+    "symptoms": [
+      "throbbing headache",
+      "one sided head pain",
+      "nausea",
+      "light sensitivity",
+      "sound sensitivity",
+      "aura",
+      "visual disturbance"
+    ],
     "symptom_text": "throbbing headache on one side of the head nausea sensitivity to light sensitivity to sound aura visual disturbance dizziness",
-    "red_flags": ["sudden worst headache of life", "weakness on one side", "slurred speech"],
+    "red_flags": [
+      "sudden worst headache of life",
+      "weakness on one side",
+      "slurred speech"
+    ],
     "description": "A neurological condition causing intense, often one-sided throbbing headaches, frequently accompanied by nausea and sensitivity to light and sound.",
-    "precautions": ["Rest in a quiet, dark room", "Identify and avoid personal triggers", "Take prescribed migraine medication early", "Maintain regular sleep and meals", "Manage stress and stay hydrated"],
+    "precautions": [
+      "Rest in a quiet, dark room",
+      "Identify and avoid personal triggers",
+      "Take prescribed migraine medication early",
+      "Maintain regular sleep and meals",
+      "Manage stress and stay hydrated"
+    ],
     "diet": "Regular balanced meals, avoid known triggers like aged cheese, caffeine and processed meats, magnesium-rich foods, and stay well hydrated."
   },
   {
     "disease": "Tension Headache",
     "specialist": "General Physician",
     "base_risk": "low",
-    "symptoms": ["dull headache", "pressure around head", "tight neck muscles", "mild pain both sides", "scalp tenderness"],
+    "symptoms": [
+      "dull headache",
+      "pressure around head",
+      "tight neck muscles",
+      "mild pain both sides",
+      "scalp tenderness"
+    ],
     "symptom_text": "dull aching headache pressure or tight band around the head tight neck and shoulder muscles mild pain on both sides scalp tenderness stress",
     "red_flags": [],
     "description": "The most common type of headache, caused by muscle tension, stress or poor posture. It feels like a tight band around the head.",
-    "precautions": ["Take short breaks from screens", "Practice relaxation and stretching", "Maintain good posture", "Use over the counter pain relief sparingly", "Ensure adequate sleep and hydration"],
+    "precautions": [
+      "Take short breaks from screens",
+      "Practice relaxation and stretching",
+      "Maintain good posture",
+      "Use over the counter pain relief sparingly",
+      "Ensure adequate sleep and hydration"
+    ],
     "diet": "Balanced regular meals, adequate hydration, limit caffeine and alcohol, and magnesium-rich foods like nuts and leafy greens."
   },
   {
     "disease": "Gastroenteritis (Stomach Flu)",
     "specialist": "General Physician / Gastroenterologist",
     "base_risk": "moderate",
-    "symptoms": ["diarrhea", "vomiting", "abdominal cramps", "nausea", "low fever", "loss of appetite", "dehydration"],
+    "symptoms": [
+      "diarrhea",
+      "vomiting",
+      "abdominal cramps",
+      "nausea",
+      "low fever",
+      "loss of appetite",
+      "dehydration"
+    ],
     "symptom_text": "watery diarrhea vomiting abdominal cramps nausea low grade fever loss of appetite dehydration stomach pain",
-    "red_flags": ["blood in stool", "signs of severe dehydration", "high fever", "no urination"],
+    "red_flags": [
+      "blood in stool",
+      "signs of severe dehydration",
+      "high fever",
+      "no urination"
+    ],
     "description": "Inflammation of the stomach and intestines, usually from a viral or bacterial infection, leading to diarrhoea and vomiting.",
-    "precautions": ["Rehydrate frequently with ORS", "Eat small bland meals", "Maintain strict hand hygiene", "Avoid dairy and oily food temporarily", "Seek care if dehydration worsens"],
+    "precautions": [
+      "Rehydrate frequently with ORS",
+      "Eat small bland meals",
+      "Maintain strict hand hygiene",
+      "Avoid dairy and oily food temporarily",
+      "Seek care if dehydration worsens"
+    ],
     "diet": "ORS and clear fluids, the BRAT diet of banana, rice, applesauce and toast, and avoid spicy, oily and dairy foods."
   },
   {
     "disease": "Food Poisoning",
     "specialist": "General Physician / Gastroenterologist",
     "base_risk": "moderate",
-    "symptoms": ["nausea", "vomiting", "diarrhea", "abdominal pain", "fever", "weakness", "cramps"],
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "abdominal pain",
+      "fever",
+      "weakness",
+      "cramps"
+    ],
     "symptom_text": "sudden nausea vomiting diarrhea abdominal pain cramps fever weakness after eating contaminated food dehydration",
-    "red_flags": ["bloody diarrhea", "high fever", "severe dehydration", "prolonged vomiting"],
+    "red_flags": [
+      "bloody diarrhea",
+      "high fever",
+      "severe dehydration",
+      "prolonged vomiting"
+    ],
     "description": "Illness caused by eating contaminated food, producing rapid onset of nausea, vomiting and diarrhoea, usually within hours of eating.",
-    "precautions": ["Stay hydrated with ORS and clear fluids", "Rest and let the stomach settle", "Avoid solid food until vomiting stops", "Do not take anti-diarrhoeal drugs without advice", "See a doctor if symptoms are severe"],
+    "precautions": [
+      "Stay hydrated with ORS and clear fluids",
+      "Rest and let the stomach settle",
+      "Avoid solid food until vomiting stops",
+      "Do not take anti-diarrhoeal drugs without advice",
+      "See a doctor if symptoms are severe"
+    ],
     "diet": "Clear fluids and ORS first, then bland foods like toast, rice and bananas, and avoid dairy, caffeine and fatty foods."
   },
   {
     "disease": "Urinary Tract Infection (UTI)",
     "specialist": "Urologist / General Physician",
     "base_risk": "moderate",
-    "symptoms": ["burning urination", "frequent urination", "cloudy urine", "pelvic pain", "strong smelling urine", "urgency"],
+    "symptoms": [
+      "burning urination",
+      "frequent urination",
+      "cloudy urine",
+      "pelvic pain",
+      "strong smelling urine",
+      "urgency"
+    ],
     "symptom_text": "burning sensation during urination frequent urination cloudy or bloody urine pelvic pain strong smelling urine urgency lower abdominal discomfort",
-    "red_flags": ["fever with back pain", "blood in urine", "vomiting"],
+    "red_flags": [
+      "fever with back pain",
+      "blood in urine",
+      "vomiting"
+    ],
     "description": "An infection in any part of the urinary system, most often the bladder, causing burning and frequent urination.",
-    "precautions": ["Drink plenty of water", "Do not hold urine for long", "Maintain genital hygiene", "Complete the full antibiotic course if prescribed", "Consult a doctor for a urine test"],
+    "precautions": [
+      "Drink plenty of water",
+      "Do not hold urine for long",
+      "Maintain genital hygiene",
+      "Complete the full antibiotic course if prescribed",
+      "Consult a doctor for a urine test"
+    ],
     "diet": "Plenty of water, cranberry juice (unsweetened), vitamin C rich foods, and avoid caffeine, alcohol and spicy foods that irritate the bladder."
   },
   {
     "disease": "Hypertension (High Blood Pressure)",
     "specialist": "Cardiologist / General Physician",
     "base_risk": "moderate",
-    "symptoms": ["headache", "dizziness", "blurred vision", "chest discomfort", "shortness of breath", "nosebleeds", "fatigue"],
+    "symptoms": [
+      "headache",
+      "dizziness",
+      "blurred vision",
+      "chest discomfort",
+      "shortness of breath",
+      "nosebleeds",
+      "fatigue"
+    ],
     "symptom_text": "persistent headache dizziness blurred vision chest discomfort shortness of breath occasional nosebleeds fatigue high blood pressure readings",
-    "red_flags": ["severe chest pain", "sudden vision loss", "severe headache with confusion"],
+    "red_flags": [
+      "severe chest pain",
+      "sudden vision loss",
+      "severe headache with confusion"
+    ],
     "description": "A chronic condition where blood pressure against artery walls is persistently high, increasing risk of heart disease and stroke.",
-    "precautions": ["Monitor blood pressure regularly", "Reduce salt intake", "Take prescribed medication consistently", "Exercise regularly and manage weight", "Reduce stress and avoid smoking"],
+    "precautions": [
+      "Monitor blood pressure regularly",
+      "Reduce salt intake",
+      "Take prescribed medication consistently",
+      "Exercise regularly and manage weight",
+      "Reduce stress and avoid smoking"
+    ],
     "diet": "Low sodium DASH diet, potassium-rich fruits and vegetables, whole grains, limit processed and fried foods, and reduce caffeine."
   },
   {
     "disease": "Type 2 Diabetes",
     "specialist": "Endocrinologist / General Physician",
     "base_risk": "moderate",
-    "symptoms": ["excessive thirst", "frequent urination", "increased hunger", "fatigue", "blurred vision", "slow healing wounds", "weight loss"],
+    "symptoms": [
+      "excessive thirst",
+      "frequent urination",
+      "increased hunger",
+      "fatigue",
+      "blurred vision",
+      "slow healing wounds",
+      "weight loss"
+    ],
     "symptom_text": "excessive thirst frequent urination increased hunger fatigue blurred vision slow healing wounds unexplained weight loss tingling in hands and feet",
-    "red_flags": ["confusion", "fruity breath", "rapid breathing", "loss of consciousness"],
+    "red_flags": [
+      "confusion",
+      "fruity breath",
+      "rapid breathing",
+      "loss of consciousness"
+    ],
     "description": "A metabolic disorder where the body cannot use insulin effectively, leading to high blood sugar over time.",
-    "precautions": ["Monitor blood glucose regularly", "Follow prescribed medication", "Maintain a low sugar balanced diet", "Exercise regularly", "Attend routine check-ups for complications"],
+    "precautions": [
+      "Monitor blood glucose regularly",
+      "Follow prescribed medication",
+      "Maintain a low sugar balanced diet",
+      "Exercise regularly",
+      "Attend routine check-ups for complications"
+    ],
     "diet": "Complex carbohydrates and whole grains, high fibre vegetables, lean protein, limit sugar and refined carbs, and controlled portion sizes."
   },
   {
     "disease": "Asthma",
     "specialist": "Pulmonologist",
     "base_risk": "moderate",
-    "symptoms": ["wheezing", "shortness of breath", "chest tightness", "cough", "difficulty breathing at night", "breathlessness on exertion"],
+    "symptoms": [
+      "wheezing",
+      "shortness of breath",
+      "chest tightness",
+      "cough",
+      "difficulty breathing at night",
+      "breathlessness on exertion"
+    ],
     "symptom_text": "wheezing shortness of breath chest tightness persistent cough difficulty breathing especially at night breathlessness on exertion triggered by allergens",
-    "red_flags": ["severe breathlessness", "inability to speak", "bluish lips", "no relief from inhaler"],
+    "red_flags": [
+      "severe breathlessness",
+      "inability to speak",
+      "bluish lips",
+      "no relief from inhaler"
+    ],
     "description": "A chronic condition where the airways narrow and swell, producing wheezing, breathlessness and coughing.",
-    "precautions": ["Keep a rescue inhaler accessible", "Identify and avoid triggers", "Follow the prescribed controller medication", "Monitor peak flow if advised", "Seek emergency care for severe attacks"],
+    "precautions": [
+      "Keep a rescue inhaler accessible",
+      "Identify and avoid triggers",
+      "Follow the prescribed controller medication",
+      "Monitor peak flow if advised",
+      "Seek emergency care for severe attacks"
+    ],
     "diet": "Anti-inflammatory foods, fruits and vegetables rich in antioxidants, omega-3 sources, and avoid known food triggers and sulphites."
   },
   {
     "disease": "Pneumonia",
     "specialist": "Pulmonologist",
     "base_risk": "high",
-    "symptoms": ["high fever", "cough with phlegm", "chest pain", "shortness of breath", "chills", "fatigue", "rapid breathing"],
+    "symptoms": [
+      "high fever",
+      "cough with phlegm",
+      "chest pain",
+      "shortness of breath",
+      "chills",
+      "fatigue",
+      "rapid breathing"
+    ],
     "symptom_text": "high fever productive cough with phlegm chest pain when breathing shortness of breath chills fatigue rapid breathing sweating",
-    "red_flags": ["severe breathlessness", "bluish lips", "confusion", "very low oxygen"],
+    "red_flags": [
+      "severe breathlessness",
+      "bluish lips",
+      "confusion",
+      "very low oxygen"
+    ],
     "description": "An infection that inflames the air sacs in the lungs, which may fill with fluid, causing cough, fever and breathing difficulty.",
-    "precautions": ["Seek prompt medical evaluation", "Complete the prescribed antibiotic course", "Rest and stay hydrated", "Monitor breathing and oxygen levels", "Get a chest X-ray if advised"],
+    "precautions": [
+      "Seek prompt medical evaluation",
+      "Complete the prescribed antibiotic course",
+      "Rest and stay hydrated",
+      "Monitor breathing and oxygen levels",
+      "Get a chest X-ray if advised"
+    ],
     "diet": "Plenty of fluids, protein for tissue repair, vitamin C and A rich foods, warm soups, and easy to digest meals."
   },
   {
     "disease": "Bronchitis",
     "specialist": "Pulmonologist / General Physician",
     "base_risk": "moderate",
-    "symptoms": ["persistent cough", "mucus production", "fatigue", "mild fever", "chest discomfort", "wheezing", "sore throat"],
+    "symptoms": [
+      "persistent cough",
+      "mucus production",
+      "fatigue",
+      "mild fever",
+      "chest discomfort",
+      "wheezing",
+      "sore throat"
+    ],
     "symptom_text": "persistent cough producing mucus fatigue mild fever chest discomfort wheezing sore throat shortness of breath",
-    "red_flags": ["coughing blood", "high persistent fever", "severe breathlessness"],
+    "red_flags": [
+      "coughing blood",
+      "high persistent fever",
+      "severe breathlessness"
+    ],
     "description": "Inflammation of the bronchial tubes that carry air to the lungs, usually causing a persistent cough with mucus.",
-    "precautions": ["Rest and stay hydrated", "Use a humidifier to ease breathing", "Avoid smoke and irritants", "Take prescribed medication", "See a doctor if cough persists beyond three weeks"],
+    "precautions": [
+      "Rest and stay hydrated",
+      "Use a humidifier to ease breathing",
+      "Avoid smoke and irritants",
+      "Take prescribed medication",
+      "See a doctor if cough persists beyond three weeks"
+    ],
     "diet": "Warm fluids and soups, honey and ginger for the throat, vitamin C rich fruits, and avoid dairy if it thickens mucus."
   },
   {
     "disease": "Sinusitis",
     "specialist": "ENT Specialist",
     "base_risk": "low",
-    "symptoms": ["facial pain", "nasal congestion", "thick nasal discharge", "reduced smell", "headache", "post nasal drip", "pressure around eyes"],
+    "symptoms": [
+      "facial pain",
+      "nasal congestion",
+      "thick nasal discharge",
+      "reduced smell",
+      "headache",
+      "post nasal drip",
+      "pressure around eyes"
+    ],
     "symptom_text": "facial pain and pressure nasal congestion thick nasal discharge reduced sense of smell headache post nasal drip pressure around the eyes and cheeks",
-    "red_flags": ["swelling around eyes", "severe headache with stiff neck", "vision changes"],
+    "red_flags": [
+      "swelling around eyes",
+      "severe headache with stiff neck",
+      "vision changes"
+    ],
     "description": "Inflammation of the sinuses, often following a cold, causing facial pressure, congestion and thick nasal discharge.",
-    "precautions": ["Use steam inhalation and saline rinses", "Stay hydrated", "Apply warm compresses to the face", "Avoid allergens and smoke", "Consult a doctor if symptoms last over 10 days"],
+    "precautions": [
+      "Use steam inhalation and saline rinses",
+      "Stay hydrated",
+      "Apply warm compresses to the face",
+      "Avoid allergens and smoke",
+      "Consult a doctor if symptoms last over 10 days"
+    ],
     "diet": "Warm fluids, spicy foods to clear congestion, vitamin C rich foods, and avoid dairy and cold foods that increase mucus."
   },
   {
     "disease": "Anemia",
     "specialist": "Hematologist / General Physician",
     "base_risk": "moderate",
-    "symptoms": ["fatigue", "weakness", "pale skin", "shortness of breath", "dizziness", "cold hands and feet", "brittle nails"],
+    "symptoms": [
+      "fatigue",
+      "weakness",
+      "pale skin",
+      "shortness of breath",
+      "dizziness",
+      "cold hands and feet",
+      "brittle nails"
+    ],
     "symptom_text": "persistent fatigue weakness pale skin shortness of breath dizziness cold hands and feet brittle nails rapid heartbeat headache",
-    "red_flags": ["chest pain", "fainting", "very rapid heartbeat"],
+    "red_flags": [
+      "chest pain",
+      "fainting",
+      "very rapid heartbeat"
+    ],
     "description": "A condition where there are not enough healthy red blood cells to carry oxygen, most often due to iron deficiency.",
-    "precautions": ["Get a blood test to confirm and find the cause", "Take iron supplements if prescribed", "Increase iron-rich foods", "Pair iron with vitamin C for absorption", "Treat any underlying cause"],
+    "precautions": [
+      "Get a blood test to confirm and find the cause",
+      "Take iron supplements if prescribed",
+      "Increase iron-rich foods",
+      "Pair iron with vitamin C for absorption",
+      "Treat any underlying cause"
+    ],
     "diet": "Iron-rich foods like leafy greens, beans, red meat and fortified cereals, vitamin C to aid absorption, and avoid tea or coffee with meals."
   },
   {
     "disease": "Hypothyroidism",
     "specialist": "Endocrinologist",
     "base_risk": "moderate",
-    "symptoms": ["fatigue", "weight gain", "cold intolerance", "dry skin", "hair loss", "constipation", "depression", "slow heart rate"],
+    "symptoms": [
+      "fatigue",
+      "weight gain",
+      "cold intolerance",
+      "dry skin",
+      "hair loss",
+      "constipation",
+      "depression",
+      "slow heart rate"
+    ],
     "symptom_text": "persistent fatigue unexplained weight gain intolerance to cold dry skin hair loss constipation low mood depression slow heart rate puffy face",
-    "red_flags": ["severe swelling", "very slow heart rate", "confusion"],
+    "red_flags": [
+      "severe swelling",
+      "very slow heart rate",
+      "confusion"
+    ],
     "description": "An underactive thyroid gland that does not produce enough thyroid hormone, slowing metabolism and causing fatigue and weight gain.",
-    "precautions": ["Get thyroid function tests", "Take thyroid medication as prescribed at the same time daily", "Attend regular follow-ups", "Maintain a healthy lifestyle", "Monitor for symptom changes"],
+    "precautions": [
+      "Get thyroid function tests",
+      "Take thyroid medication as prescribed at the same time daily",
+      "Attend regular follow-ups",
+      "Maintain a healthy lifestyle",
+      "Monitor for symptom changes"
+    ],
     "diet": "Iodine and selenium sources, whole foods, adequate fibre for constipation, and limit heavily processed and goitrogenic foods in excess."
   },
   {
     "disease": "Acid Reflux (GERD)",
     "specialist": "Gastroenterologist",
     "base_risk": "low",
-    "symptoms": ["heartburn", "acid regurgitation", "chest discomfort", "difficulty swallowing", "sour taste", "burping", "throat irritation"],
+    "symptoms": [
+      "heartburn",
+      "acid regurgitation",
+      "chest discomfort",
+      "difficulty swallowing",
+      "sour taste",
+      "burping",
+      "throat irritation"
+    ],
     "symptom_text": "burning heartburn acid regurgitation chest discomfort after eating difficulty swallowing sour taste in mouth frequent burping throat irritation worse when lying down",
-    "red_flags": ["difficulty swallowing solids", "unintentional weight loss", "vomiting blood"],
+    "red_flags": [
+      "difficulty swallowing solids",
+      "unintentional weight loss",
+      "vomiting blood"
+    ],
     "description": "A digestive disorder where stomach acid flows back into the food pipe, causing heartburn and regurgitation.",
-    "precautions": ["Avoid large and late meals", "Do not lie down right after eating", "Elevate the head while sleeping", "Avoid trigger foods", "Take antacids or prescribed medication"],
+    "precautions": [
+      "Avoid large and late meals",
+      "Do not lie down right after eating",
+      "Elevate the head while sleeping",
+      "Avoid trigger foods",
+      "Take antacids or prescribed medication"
+    ],
     "diet": "Small frequent meals, high fibre foods, non-citrus fruits and vegetables, and avoid spicy, fatty, caffeinated and acidic foods."
   },
   {
     "disease": "Chickenpox",
     "specialist": "General Physician / Dermatologist",
     "base_risk": "moderate",
-    "symptoms": ["itchy rash", "blisters", "fever", "fatigue", "loss of appetite", "headache", "red spots"],
+    "symptoms": [
+      "itchy rash",
+      "blisters",
+      "fever",
+      "fatigue",
+      "loss of appetite",
+      "headache",
+      "red spots"
+    ],
     "symptom_text": "itchy rash with fluid filled blisters spreading across the body fever fatigue loss of appetite headache red spots turning into scabs",
-    "red_flags": ["high persistent fever", "difficulty breathing", "rash near eyes", "signs of skin infection"],
+    "red_flags": [
+      "high persistent fever",
+      "difficulty breathing",
+      "rash near eyes",
+      "signs of skin infection"
+    ],
     "description": "A highly contagious viral infection causing an itchy blister-like rash along with fever and fatigue.",
-    "precautions": ["Isolate to prevent spreading", "Avoid scratching to prevent scarring", "Use calamine lotion for itching", "Keep nails trimmed and skin clean", "Stay hydrated and rest"],
+    "precautions": [
+      "Isolate to prevent spreading",
+      "Avoid scratching to prevent scarring",
+      "Use calamine lotion for itching",
+      "Keep nails trimmed and skin clean",
+      "Stay hydrated and rest"
+    ],
     "diet": "Soft bland foods, cool fluids, avoid salty and acidic foods that irritate mouth sores, and vitamin rich soft fruits."
   },
   {
     "disease": "Typhoid Fever",
     "specialist": "General Physician / Infectious Disease",
     "base_risk": "high",
-    "symptoms": ["prolonged fever", "abdominal pain", "weakness", "headache", "loss of appetite", "constipation or diarrhea", "rose colored spots"],
+    "symptoms": [
+      "prolonged fever",
+      "abdominal pain",
+      "weakness",
+      "headache",
+      "loss of appetite",
+      "constipation or diarrhea",
+      "rose colored spots"
+    ],
     "symptom_text": "prolonged stepwise fever abdominal pain weakness headache loss of appetite constipation or diarrhea rose colored spots on the abdomen fatigue",
-    "red_flags": ["severe abdominal pain", "blood in stool", "confusion", "very high fever"],
+    "red_flags": [
+      "severe abdominal pain",
+      "blood in stool",
+      "confusion",
+      "very high fever"
+    ],
     "description": "A bacterial infection from contaminated food or water, causing a sustained high fever, abdominal pain and weakness.",
-    "precautions": ["Get a blood test and start prescribed antibiotics", "Maintain strict hydration", "Practice food and water hygiene", "Complete the full antibiotic course", "Rest until fully recovered"],
+    "precautions": [
+      "Get a blood test and start prescribed antibiotics",
+      "Maintain strict hydration",
+      "Practice food and water hygiene",
+      "Complete the full antibiotic course",
+      "Rest until fully recovered"
+    ],
     "diet": "High calorie soft foods, plenty of fluids and ORS, boiled and easily digestible foods, and avoid high fibre and spicy foods during illness."
   },
   {
     "disease": "Conjunctivitis (Pink Eye)",
     "specialist": "Ophthalmologist",
     "base_risk": "low",
-    "symptoms": ["red eyes", "itchy eyes", "watery discharge", "gritty feeling", "eye swelling", "crusting of eyelids"],
+    "symptoms": [
+      "red eyes",
+      "itchy eyes",
+      "watery discharge",
+      "gritty feeling",
+      "eye swelling",
+      "crusting of eyelids"
+    ],
     "symptom_text": "red or pink eyes itchy eyes watery or sticky discharge gritty feeling in the eye swelling of the eyelids crusting of the eyelids in the morning",
-    "red_flags": ["severe eye pain", "vision loss", "sensitivity to light"],
+    "red_flags": [
+      "severe eye pain",
+      "vision loss",
+      "sensitivity to light"
+    ],
     "description": "Inflammation of the transparent membrane covering the eye, commonly from a viral, bacterial or allergic cause.",
-    "precautions": ["Avoid touching or rubbing the eyes", "Wash hands frequently", "Do not share towels or eye makeup", "Use prescribed eye drops", "Apply a clean warm or cool compress"],
+    "precautions": [
+      "Avoid touching or rubbing the eyes",
+      "Wash hands frequently",
+      "Do not share towels or eye makeup",
+      "Use prescribed eye drops",
+      "Apply a clean warm or cool compress"
+    ],
     "diet": "Vitamin A and C rich foods for eye health, plenty of water, leafy greens and colourful vegetables, and omega-3 sources."
   },
   {
     "disease": "Allergic Rhinitis",
     "specialist": "ENT Specialist / Allergist",
     "base_risk": "low",
-    "symptoms": ["sneezing", "itchy nose", "runny nose", "nasal congestion", "watery eyes", "itchy throat", "post nasal drip"],
+    "symptoms": [
+      "sneezing",
+      "itchy nose",
+      "runny nose",
+      "nasal congestion",
+      "watery eyes",
+      "itchy throat",
+      "post nasal drip"
+    ],
     "symptom_text": "frequent sneezing itchy nose runny nose nasal congestion watery and itchy eyes itchy throat post nasal drip triggered by allergens like dust or pollen",
     "red_flags": [],
     "description": "An allergic reaction causing sneezing, a runny or blocked nose and itchy eyes when exposed to allergens like dust or pollen.",
-    "precautions": ["Identify and avoid allergens", "Keep windows closed during high pollen days", "Use antihistamines as needed", "Rinse nasal passages with saline", "Keep living spaces dust-free"],
+    "precautions": [
+      "Identify and avoid allergens",
+      "Keep windows closed during high pollen days",
+      "Use antihistamines as needed",
+      "Rinse nasal passages with saline",
+      "Keep living spaces dust-free"
+    ],
     "diet": "Anti-inflammatory foods, vitamin C rich fruits, local honey (traditionally used), omega-3 sources, and stay well hydrated."
   },
   {
     "disease": "Vertigo",
     "specialist": "ENT Specialist / Neurologist",
     "base_risk": "moderate",
-    "symptoms": ["spinning sensation", "dizziness", "loss of balance", "nausea", "vomiting", "unsteadiness", "lightheadedness"],
+    "symptoms": [
+      "spinning sensation",
+      "dizziness",
+      "loss of balance",
+      "nausea",
+      "vomiting",
+      "unsteadiness",
+      "lightheadedness"
+    ],
     "symptom_text": "spinning sensation dizziness loss of balance nausea vomiting unsteadiness lightheadedness worsened by head movement",
-    "red_flags": ["slurred speech", "weakness on one side", "double vision", "severe headache"],
+    "red_flags": [
+      "slurred speech",
+      "weakness on one side",
+      "double vision",
+      "severe headache"
+    ],
     "description": "A sensation that you or your surroundings are spinning, often due to inner ear problems affecting balance.",
-    "precautions": ["Move slowly and avoid sudden head movements", "Sit or lie down when dizzy", "Stay hydrated", "Perform prescribed vestibular exercises", "See a doctor to identify the cause"],
+    "precautions": [
+      "Move slowly and avoid sudden head movements",
+      "Sit or lie down when dizzy",
+      "Stay hydrated",
+      "Perform prescribed vestibular exercises",
+      "See a doctor to identify the cause"
+    ],
     "diet": "Reduce salt intake, stay hydrated, limit caffeine and alcohol, and eat regular balanced meals to avoid low blood sugar."
+  },
+  {
+    "disease": "Peptic Ulcer Disease",
+    "specialist": "Gastroenterologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "burning upper abdominal pain",
+      "bloating",
+      "nausea",
+      "early fullness",
+      "indigestion",
+      "belching"
+    ],
+    "symptom_text": "burning or gnawing upper abdominal pain bloating nausea early fullness indigestion belching pain related to meals",
+    "red_flags": [
+      "vomiting blood",
+      "black tarry stools",
+      "sudden severe abdominal pain",
+      "fainting"
+    ],
+    "description": "Open sores in the lining of the stomach or upper small intestine, often associated with Helicobacter pylori infection or use of certain pain medicines.",
+    "precautions": [
+      "Arrange medical evaluation for persistent symptoms",
+      "Avoid smoking",
+      "Avoid medicines that irritate the stomach unless advised",
+      "Take prescribed treatment as directed",
+      "Seek urgent care for bleeding symptoms"
+    ],
+    "diet": "Eat balanced meals and identify foods that worsen symptoms; avoid alcohol and personally irritating foods."
+  },
+  {
+    "disease": "Irritable Bowel Syndrome (IBS)",
+    "specialist": "Gastroenterologist",
+    "base_risk": "low",
+    "symptoms": [
+      "abdominal pain",
+      "bloating",
+      "diarrhea",
+      "constipation",
+      "excess gas",
+      "mucus in stool"
+    ],
+    "symptom_text": "recurrent abdominal pain bloating excess gas diarrhea constipation or alternating bowel habits mucus in stool",
+    "red_flags": [
+      "blood in stool",
+      "unexplained weight loss",
+      "fever",
+      "new symptoms at older age"
+    ],
+    "description": "A chronic disorder of gut-brain interaction that can cause abdominal pain and changes in bowel habits without visible structural damage.",
+    "precautions": [
+      "Keep a symptom and food diary",
+      "Maintain regular physical activity",
+      "Manage stress and sleep",
+      "Discuss persistent symptoms with a clinician",
+      "Use medicines only as advised"
+    ],
+    "diet": "Consider regular meals, adequate fluids and an individually guided fibre or low-FODMAP approach."
+  },
+  {
+    "disease": "Constipation",
+    "specialist": "General Physician / Gastroenterologist",
+    "base_risk": "low",
+    "symptoms": [
+      "infrequent bowel movements",
+      "hard stools",
+      "straining",
+      "feeling of incomplete evacuation",
+      "abdominal bloating"
+    ],
+    "symptom_text": "infrequent bowel movements hard dry stools straining abdominal bloating and feeling of incomplete evacuation",
+    "red_flags": [
+      "severe abdominal pain",
+      "vomiting",
+      "blood in stool",
+      "inability to pass gas"
+    ],
+    "description": "A condition in which bowel movements become difficult or less frequent, often related to diet, fluid intake, medicines or other conditions.",
+    "precautions": [
+      "Increase fibre gradually",
+      "Drink adequate water",
+      "Stay physically active",
+      "Do not ignore the urge to pass stool",
+      "Seek evaluation if persistent or sudden"
+    ],
+    "diet": "Include vegetables, fruits, legumes and whole grains, with adequate fluids."
+  },
+  {
+    "disease": "Gallstones",
+    "specialist": "Gastroenterologist / General Surgeon",
+    "base_risk": "moderate",
+    "symptoms": [
+      "right upper abdominal pain",
+      "pain after fatty meals",
+      "nausea",
+      "vomiting",
+      "upper back pain"
+    ],
+    "symptom_text": "episodes of right upper abdominal pain after meals especially fatty foods nausea vomiting pain radiating to the back",
+    "red_flags": [
+      "fever with abdominal pain",
+      "yellow skin or eyes",
+      "persistent severe pain",
+      "dark urine"
+    ],
+    "description": "Hardened deposits that form in the gallbladder and may cause pain or blockage of bile ducts.",
+    "precautions": [
+      "Seek medical assessment for recurrent pain",
+      "Avoid foods that trigger symptoms",
+      "Follow the treatment plan",
+      "Do not self-treat severe abdominal pain",
+      "Seek urgent care for fever or jaundice"
+    ],
+    "diet": "Choose balanced meals and moderate high-fat foods if they trigger symptoms."
+  },
+  {
+    "disease": "Acute Appendicitis",
+    "specialist": "General Surgeon",
+    "base_risk": "high",
+    "symptoms": [
+      "abdominal pain",
+      "pain near navel moving to right lower abdomen",
+      "loss of appetite",
+      "nausea",
+      "vomiting",
+      "fever"
+    ],
+    "symptom_text": "abdominal pain beginning near the navel and moving to the lower right abdomen loss of appetite nausea vomiting and fever",
+    "red_flags": [
+      "worsening or severe abdominal pain",
+      "rigid or swollen abdomen",
+      "fainting",
+      "persistent vomiting"
+    ],
+    "description": "Inflammation of the appendix that can become an emergency and usually requires prompt hospital assessment.",
+    "precautions": [
+      "Seek emergency medical assessment for suspected appendicitis",
+      "Do not delay care to try home remedies",
+      "Avoid eating or drinking if urgent surgery may be needed and follow medical advice",
+      "Do not use laxatives"
+    ],
+    "diet": "There is no diet treatment; follow emergency medical advice."
+  },
+  {
+    "disease": "Irritable Bowel / Lactose Intolerance",
+    "specialist": "Gastroenterologist",
+    "base_risk": "low",
+    "symptoms": [
+      "bloating after dairy",
+      "gas",
+      "abdominal cramps",
+      "diarrhea",
+      "nausea"
+    ],
+    "symptom_text": "bloating gas abdominal cramps nausea or diarrhea after consuming milk or dairy products",
+    "red_flags": [
+      "blood in stool",
+      "persistent vomiting",
+      "unexplained weight loss",
+      "severe dehydration"
+    ],
+    "description": "Difficulty digesting lactose, the sugar found in milk and some dairy products, due to low lactase enzyme activity.",
+    "precautions": [
+      "Track symptoms after dairy intake",
+      "Discuss testing if symptoms are persistent",
+      "Try lactose-free alternatives if appropriate",
+      "Maintain adequate calcium and vitamin D intake",
+      "Seek care for warning signs"
+    ],
+    "diet": "Use lactose-free dairy or suitable fortified alternatives and maintain a balanced diet."
+  },
+  {
+    "disease": "Peanut / Food Allergy",
+    "specialist": "Allergist / Immunologist",
+    "base_risk": "high",
+    "symptoms": [
+      "itching",
+      "hives",
+      "lip swelling",
+      "abdominal cramps",
+      "vomiting",
+      "wheezing"
+    ],
+    "symptom_text": "itching hives swelling of lips or face abdominal cramps vomiting wheezing after eating a particular food",
+    "red_flags": [
+      "difficulty breathing",
+      "throat or tongue swelling",
+      "fainting",
+      "rapid worsening after food exposure"
+    ],
+    "description": "An immune reaction to a food that can range from mild skin or digestive symptoms to life-threatening anaphylaxis.",
+    "precautions": [
+      "Avoid the confirmed trigger food",
+      "Read food labels and ask about cross-contact",
+      "Follow an allergist's emergency plan",
+      "Carry prescribed epinephrine if advised",
+      "Use emergency services for possible anaphylaxis"
+    ],
+    "diet": "Avoid the confirmed allergen while maintaining nutrition with safe alternatives."
+  },
+  {
+    "disease": "Eczema (Atopic Dermatitis)",
+    "specialist": "Dermatologist",
+    "base_risk": "low",
+    "symptoms": [
+      "itchy skin",
+      "dry skin",
+      "red patches",
+      "scaly rash",
+      "cracked skin",
+      "thickened skin"
+    ],
+    "symptom_text": "itchy dry skin red inflamed patches scaly rash cracked skin and recurring flare-ups",
+    "red_flags": [
+      "fever with spreading rash",
+      "pus or increasing pain",
+      "rapidly worsening skin",
+      "rash near the eyes with swelling"
+    ],
+    "description": "A chronic inflammatory skin condition that causes dry, itchy and easily irritated skin.",
+    "precautions": [
+      "Moisturize regularly with fragrance-free products",
+      "Use gentle cleansers",
+      "Avoid known irritants",
+      "Follow prescribed topical treatment",
+      "Seek care for signs of infection"
+    ],
+    "diet": "Eat a balanced diet; avoid eliminating foods unless a clinician identifies a relevant allergy."
+  },
+  {
+    "disease": "Psoriasis",
+    "specialist": "Dermatologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "thick red skin patches",
+      "silvery scales",
+      "itching",
+      "dry cracked skin",
+      "nail pitting",
+      "joint stiffness"
+    ],
+    "symptom_text": "raised red patches covered with silvery scales itching dry cracked skin nail pitting and sometimes joint stiffness",
+    "red_flags": [
+      "sudden widespread redness",
+      "fever with extensive rash",
+      "severe joint swelling",
+      "rapid skin deterioration"
+    ],
+    "description": "A chronic immune-mediated condition that speeds up skin cell turnover, causing inflamed scaly plaques.",
+    "precautions": [
+      "Arrange dermatology review",
+      "Moisturize skin",
+      "Avoid picking scales",
+      "Follow prescribed treatment",
+      "Discuss joint pain with a clinician"
+    ],
+    "diet": "Maintain a balanced diet and healthy weight; no specific diet cures psoriasis."
+  },
+  {
+    "disease": "Acne Vulgaris",
+    "specialist": "Dermatologist",
+    "base_risk": "low",
+    "symptoms": [
+      "blackheads",
+      "whiteheads",
+      "pimples",
+      "pus-filled spots",
+      "tender nodules",
+      "oily skin"
+    ],
+    "symptom_text": "blackheads whiteheads pimples pustules oily skin and sometimes painful deep nodules on the face chest or back",
+    "red_flags": [
+      "rapidly worsening painful lesions",
+      "fever with skin infection",
+      "significant scarring",
+      "severe emotional distress"
+    ],
+    "description": "A common skin condition caused by blocked and inflamed hair follicles and oil glands.",
+    "precautions": [
+      "Use a gentle cleanser",
+      "Avoid picking or squeezing lesions",
+      "Choose non-comedogenic skin products",
+      "Use acne treatments as directed",
+      "Seek care for painful or scarring acne"
+    ],
+    "diet": "Eat a balanced diet; some people notice triggers, but restrictive diets are not routinely necessary."
+  },
+  {
+    "disease": "Urticaria (Hives)",
+    "specialist": "Dermatologist / Allergist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "raised itchy welts",
+      "red skin patches",
+      "swelling",
+      "itching",
+      "rash that changes location"
+    ],
+    "symptom_text": "sudden raised itchy welts red patches and sometimes swelling that may appear and disappear in different areas",
+    "red_flags": [
+      "tongue or throat swelling",
+      "difficulty breathing",
+      "fainting",
+      "rapidly progressing symptoms"
+    ],
+    "description": "A skin reaction that causes temporary raised itchy welts, sometimes triggered by infections, medicines or allergens.",
+    "precautions": [
+      "Seek emergency care for breathing or throat symptoms",
+      "Avoid known triggers",
+      "Discuss recurrent hives with a clinician",
+      "Use antihistamines only as advised",
+      "Avoid overheating if it worsens symptoms"
+    ],
+    "diet": "No special diet is needed unless a specific food trigger is identified."
+  },
+  {
+    "disease": "Ringworm (Tinea)",
+    "specialist": "Dermatologist",
+    "base_risk": "low",
+    "symptoms": [
+      "ring-shaped rash",
+      "itching",
+      "scaly skin",
+      "red border",
+      "hair loss in affected area"
+    ],
+    "symptom_text": "itchy circular scaly rash with a raised red border sometimes with hair loss on the scalp",
+    "red_flags": [
+      "rapidly spreading rash",
+      "painful swelling or pus",
+      "scalp involvement with hair loss",
+      "fever"
+    ],
+    "description": "A contagious fungal infection of the skin, scalp or nails; it is not caused by a worm.",
+    "precautions": [
+      "Keep the area clean and dry",
+      "Avoid sharing towels and clothing",
+      "Do not use steroid creams alone unless prescribed",
+      "Complete prescribed antifungal treatment",
+      "Seek care for scalp or extensive infection"
+    ],
+    "diet": "A normal balanced diet is appropriate; food does not treat the fungal infection."
+  },
+  {
+    "disease": "Urinary Kidney Stone",
+    "specialist": "Urologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "severe side or back pain",
+      "pain radiating to groin",
+      "blood in urine",
+      "nausea",
+      "vomiting",
+      "painful urination"
+    ],
+    "symptom_text": "severe wave-like pain in the side or back radiating to the groin blood in urine nausea vomiting and painful urination",
+    "red_flags": [
+      "fever or chills with flank pain",
+      "inability to urinate",
+      "uncontrolled pain",
+      "persistent vomiting"
+    ],
+    "description": "A hard deposit of minerals and salts that forms in the urinary tract and may cause severe pain when moving.",
+    "precautions": [
+      "Seek prompt assessment for severe pain",
+      "Follow advice on imaging and urine tests",
+      "Use prescribed pain relief",
+      "Discuss stone prevention after diagnosis",
+      "Seek urgent care for fever or inability to urinate"
+    ],
+    "diet": "Drink fluids as advised and follow stone-specific dietary advice based on stone analysis."
+  },
+  {
+    "disease": "Chronic Kidney Disease",
+    "specialist": "Nephrologist",
+    "base_risk": "high",
+    "symptoms": [
+      "fatigue",
+      "ankle swelling",
+      "puffy eyes",
+      "changes in urination",
+      "poor appetite",
+      "itchy skin"
+    ],
+    "symptom_text": "persistent fatigue swelling of ankles or around eyes changes in urination poor appetite itchy skin and high blood pressure",
+    "red_flags": [
+      "severe breathlessness",
+      "chest pain",
+      "confusion",
+      "very little or no urine"
+    ],
+    "description": "Long-term loss of kidney function that can affect fluid balance, blood pressure and waste removal.",
+    "precautions": [
+      "Arrange kidney function and urine tests",
+      "Monitor blood pressure and diabetes if present",
+      "Take medicines only as prescribed",
+      "Avoid unapproved painkillers or supplements",
+      "Follow nephrology advice"
+    ],
+    "diet": "Dietary needs depend on kidney function and laboratory results; follow individualized renal diet advice."
+  },
+  {
+    "disease": "Urinary Incontinence",
+    "specialist": "Urologist / Gynecologist",
+    "base_risk": "low",
+    "symptoms": [
+      "urine leakage",
+      "leakage while coughing",
+      "sudden urge to urinate",
+      "frequent urination",
+      "nighttime urination"
+    ],
+    "symptom_text": "unintentional urine leakage when coughing or exercising sudden urgent need to urinate frequent urination and nighttime urination",
+    "red_flags": [
+      "new inability to urinate",
+      "blood in urine",
+      "fever with back pain",
+      "new leg weakness or numbness"
+    ],
+    "description": "Loss of bladder control that may occur with physical activity, urgency or other bladder conditions.",
+    "precautions": [
+      "Discuss symptoms with a clinician",
+      "Keep a bladder diary",
+      "Try pelvic floor exercises with guidance",
+      "Review medicines and fluid habits with a clinician",
+      "Seek care for sudden neurological symptoms"
+    ],
+    "diet": "Maintain hydration and note whether caffeine or other drinks worsen urgency."
+  },
+  {
+    "disease": "Benign Prostatic Hyperplasia (BPH)",
+    "specialist": "Urologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "weak urine stream",
+      "difficulty starting urination",
+      "frequent urination",
+      "nighttime urination",
+      "incomplete bladder emptying"
+    ],
+    "symptom_text": "weak urine stream difficulty starting urination frequent nighttime urination dribbling and feeling that the bladder is not empty",
+    "red_flags": [
+      "inability to urinate",
+      "blood in urine",
+      "fever with urinary symptoms",
+      "severe lower abdominal pain"
+    ],
+    "description": "Non-cancerous enlargement of the prostate gland that can press on the urethra and affect urination.",
+    "precautions": [
+      "Arrange urology assessment",
+      "Review medicines with a clinician",
+      "Do not delay care if unable to urinate",
+      "Limit evening fluids if advised",
+      "Follow prescribed treatment"
+    ],
+    "diet": "Maintain a balanced diet and discuss fluid timing and caffeine intake with a clinician."
+  },
+  {
+    "disease": "Polycystic Ovary Syndrome (PCOS)",
+    "specialist": "Gynecologist / Endocrinologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "irregular periods",
+      "acne",
+      "excess facial hair",
+      "weight changes",
+      "hair thinning",
+      "difficulty conceiving"
+    ],
+    "symptom_text": "irregular or missed periods acne excess facial or body hair scalp hair thinning weight changes and difficulty conceiving",
+    "red_flags": [
+      "very heavy bleeding",
+      "severe sudden pelvic pain",
+      "fainting",
+      "possible pregnancy with pain or bleeding"
+    ],
+    "description": "A hormonal and metabolic condition that can affect ovulation, menstrual cycles and androgen levels.",
+    "precautions": [
+      "Seek evaluation for irregular periods",
+      "Discuss metabolic and hormonal screening",
+      "Follow individualized treatment",
+      "Maintain regular physical activity",
+      "Discuss fertility goals with a clinician"
+    ],
+    "diet": "Choose balanced meals with fibre-rich carbohydrates, protein and healthy fats; no single diet cures PCOS."
+  },
+  {
+    "disease": "Endometriosis",
+    "specialist": "Gynecologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "painful periods",
+      "chronic pelvic pain",
+      "pain during intercourse",
+      "painful bowel movements",
+      "painful urination during periods",
+      "fertility difficulty"
+    ],
+    "symptom_text": "severe period pain chronic pelvic pain pain during intercourse painful bowel movements or urination around periods and possible fertility difficulty",
+    "red_flags": [
+      "sudden severe pelvic pain",
+      "fainting",
+      "fever",
+      "heavy bleeding with weakness"
+    ],
+    "description": "A condition in which tissue similar to the uterine lining grows outside the uterus and may cause inflammation and pain.",
+    "precautions": [
+      "Arrange gynecological evaluation",
+      "Track menstrual and pain symptoms",
+      "Discuss pain management options",
+      "Follow prescribed treatment",
+      "Seek urgent care for sudden severe pain"
+    ],
+    "diet": "Eat a balanced diet; dietary changes may help comfort but do not replace medical treatment."
+  },
+  {
+    "disease": "Dysmenorrhea (Period Cramps)",
+    "specialist": "Gynecologist / General Physician",
+    "base_risk": "low",
+    "symptoms": [
+      "lower abdominal cramps",
+      "lower back pain",
+      "nausea",
+      "diarrhea",
+      "headache",
+      "pain during menstruation"
+    ],
+    "symptom_text": "cramping lower abdominal pain around menstruation lower back pain nausea diarrhea and headache",
+    "red_flags": [
+      "sudden severe pelvic pain",
+      "very heavy bleeding",
+      "fainting",
+      "fever"
+    ],
+    "description": "Painful menstrual cramps caused by uterine contractions; severe or changing pain may need evaluation for another cause.",
+    "precautions": [
+      "Use a warm compress",
+      "Try gentle movement",
+      "Discuss suitable pain relief with a clinician",
+      "Track changes in menstrual pain",
+      "Seek evaluation if pain disrupts daily life"
+    ],
+    "diet": "Stay hydrated and eat regular balanced meals; iron-rich foods can help replace iron lost with heavy periods."
+  },
+  {
+    "disease": "Pelvic Inflammatory Disease (PID)",
+    "specialist": "Gynecologist",
+    "base_risk": "high",
+    "symptoms": [
+      "lower abdominal pain",
+      "pelvic pain",
+      "abnormal vaginal discharge",
+      "pain during intercourse",
+      "fever",
+      "irregular bleeding"
+    ],
+    "symptom_text": "lower abdominal or pelvic pain unusual vaginal discharge pain during intercourse fever and bleeding between periods",
+    "red_flags": [
+      "severe abdominal pain",
+      "high fever",
+      "vomiting",
+      "fainting",
+      "pregnancy with pelvic pain"
+    ],
+    "description": "An infection of the female reproductive organs that requires prompt medical assessment and treatment.",
+    "precautions": [
+      "Seek prompt medical evaluation",
+      "Complete prescribed antibiotics",
+      "Avoid sexual activity until treatment guidance is followed",
+      "Inform recent sexual partners as advised",
+      "Attend follow-up testing"
+    ],
+    "diet": "Maintain hydration and balanced meals; diet does not treat the infection."
+  },
+  {
+    "disease": "Migraine with Aura",
+    "specialist": "Neurologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "flashing lights",
+      "zigzag lines",
+      "temporary blind spots",
+      "tingling",
+      "speech difficulty before headache",
+      "throbbing headache"
+    ],
+    "symptom_text": "temporary flashing lights zigzag lines blind spots tingling or speech symptoms followed by a migraine headache",
+    "red_flags": [
+      "first or sudden new neurological symptoms",
+      "weakness on one side",
+      "symptoms lasting longer than usual",
+      "sudden severe headache"
+    ],
+    "description": "A migraine subtype in which reversible visual, sensory or speech symptoms occur before or during the headache.",
+    "precautions": [
+      "Discuss new aura symptoms with a clinician",
+      "Use prescribed migraine treatment",
+      "Track triggers and episodes",
+      "Rest in a quiet dark room",
+      "Seek emergency care for stroke-like symptoms"
+    ],
+    "diet": "Eat regular meals, stay hydrated and identify individual food triggers."
+  },
+  {
+    "disease": "Epilepsy",
+    "specialist": "Neurologist",
+    "base_risk": "high",
+    "symptoms": [
+      "recurrent seizures",
+      "staring spells",
+      "uncontrolled jerking",
+      "temporary loss of awareness",
+      "confusion after episode"
+    ],
+    "symptom_text": "repeated episodes of uncontrolled jerking staring spells temporary loss of awareness and confusion after an episode",
+    "red_flags": [
+      "seizure lasting five minutes or longer",
+      "repeated seizures without recovery",
+      "first seizure",
+      "breathing difficulty or serious injury"
+    ],
+    "description": "A neurological disorder characterized by an enduring tendency to have recurrent unprovoked seizures.",
+    "precautions": [
+      "Seek medical assessment for any first seizure",
+      "Take prescribed anti-seizure medicine consistently",
+      "Avoid known seizure triggers",
+      "Follow a seizure safety plan",
+      "Call emergency services for prolonged or repeated seizures"
+    ],
+    "diet": "Follow a clinician-guided diet; specialized diets are used only in selected cases under medical supervision."
+  },
+  {
+    "disease": "Stroke",
+    "specialist": "Emergency Medicine / Neurologist",
+    "base_risk": "high",
+    "symptoms": [
+      "sudden facial droop",
+      "arm weakness",
+      "speech difficulty",
+      "sudden vision changes",
+      "sudden balance loss",
+      "sudden severe headache"
+    ],
+    "symptom_text": "sudden facial drooping arm or leg weakness speech difficulty vision changes dizziness loss of balance or severe headache",
+    "red_flags": [
+      "any sudden stroke-like symptom"
+    ],
+    "description": "A medical emergency caused by interrupted blood flow to the brain or bleeding in the brain.",
+    "precautions": [
+      "Call emergency services immediately",
+      "Note when symptoms were first observed",
+      "Do not give food drink or medication unless directed",
+      "Do not wait for symptoms to improve",
+      "Arrange emergency hospital assessment"
+    ],
+    "diet": "Diet is not an acute treatment; after stabilization follow clinician advice for prevention and recovery."
+  },
+  {
+    "disease": "Coronary Artery Disease",
+    "specialist": "Cardiologist",
+    "base_risk": "high",
+    "symptoms": [
+      "chest pressure",
+      "chest tightness",
+      "shortness of breath",
+      "pain in arm or jaw",
+      "fatigue",
+      "exercise-related discomfort"
+    ],
+    "symptom_text": "chest pressure or tightness shortness of breath discomfort spreading to arm jaw back or neck and symptoms with exertion",
+    "red_flags": [
+      "new or severe chest pain",
+      "chest pain at rest",
+      "cold sweating with chest discomfort",
+      "fainting or severe breathlessness"
+    ],
+    "description": "Narrowing of the heart's blood-supplying arteries, which can reduce blood flow and cause angina or heart attack.",
+    "precautions": [
+      "Seek emergency help for possible heart attack symptoms",
+      "Follow prescribed cardiac medicines",
+      "Attend cardiovascular follow-ups",
+      "Avoid smoking",
+      "Manage blood pressure cholesterol and diabetes with medical guidance"
+    ],
+    "diet": "Choose a heart-healthy pattern with vegetables, fruits, whole grains, legumes and unsaturated fats; limit excess salt and saturated fat."
+  },
+  {
+    "disease": "Heart Failure",
+    "specialist": "Cardiologist",
+    "base_risk": "high",
+    "symptoms": [
+      "breathlessness",
+      "ankle swelling",
+      "fatigue",
+      "difficulty lying flat",
+      "rapid weight gain",
+      "nighttime breathlessness"
+    ],
+    "symptom_text": "shortness of breath on activity or lying flat ankle swelling fatigue sudden weight gain and waking at night breathless",
+    "red_flags": [
+      "severe breathlessness at rest",
+      "chest pain",
+      "fainting",
+      "blue or grey lips"
+    ],
+    "description": "A condition in which the heart cannot pump or fill with blood effectively enough to meet the body's needs.",
+    "precautions": [
+      "Follow the heart failure care plan",
+      "Take prescribed medicines",
+      "Monitor weight and swelling as advised",
+      "Follow individualized fluid and salt guidance",
+      "Seek urgent care for worsening breathlessness"
+    ],
+    "diet": "Follow clinician-specific sodium and fluid advice; avoid making major fluid changes without guidance."
+  },
+  {
+    "disease": "Arrhythmia",
+    "specialist": "Cardiologist / Electrophysiologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "palpitations",
+      "racing heartbeat",
+      "slow heartbeat",
+      "dizziness",
+      "fatigue",
+      "shortness of breath"
+    ],
+    "symptom_text": "irregular heartbeat racing or fluttering heart dizziness fatigue shortness of breath or episodes of a slow pulse",
+    "red_flags": [
+      "fainting",
+      "chest pain",
+      "severe breathlessness",
+      "palpitations with collapse"
+    ],
+    "description": "A disorder of heart rhythm in which the heartbeat may be too fast, too slow or irregular.",
+    "precautions": [
+      "Arrange assessment for recurrent palpitations",
+      "Record episode duration and triggers",
+      "Review stimulant use and medicines with a clinician",
+      "Follow prescribed treatment",
+      "Seek emergency care for fainting or chest pain"
+    ],
+    "diet": "Maintain hydration and a balanced diet; discuss caffeine and alcohol if they trigger symptoms."
+  },
+  {
+    "disease": "Deep Vein Thrombosis (DVT)",
+    "specialist": "Vascular Medicine / General Physician",
+    "base_risk": "high",
+    "symptoms": [
+      "one-sided leg swelling",
+      "calf pain",
+      "warmth in leg",
+      "red or discoloured skin",
+      "tenderness"
+    ],
+    "symptom_text": "swelling in one leg calf pain tenderness warmth and red or discoloured skin especially after immobility",
+    "red_flags": [
+      "sudden shortness of breath",
+      "chest pain",
+      "coughing blood",
+      "fainting"
+    ],
+    "description": "A blood clot in a deep vein, usually in the leg, that can travel to the lungs and become life-threatening.",
+    "precautions": [
+      "Seek urgent medical assessment for suspected DVT",
+      "Do not massage the affected leg",
+      "Follow prescribed anticoagulant treatment",
+      "Move regularly during long travel when safe",
+      "Call emergency services for chest symptoms"
+    ],
+    "diet": "No specific diet treats DVT; follow anticoagulant-related food guidance if prescribed."
+  },
+  {
+    "disease": "Pulmonary Embolism",
+    "specialist": "Emergency Medicine / Pulmonologist",
+    "base_risk": "high",
+    "symptoms": [
+      "sudden shortness of breath",
+      "chest pain worse with breathing",
+      "rapid heartbeat",
+      "cough",
+      "lightheadedness"
+    ],
+    "symptom_text": "sudden breathlessness sharp chest pain worse on breathing rapid heartbeat cough and lightheadedness",
+    "red_flags": [
+      "sudden severe breathlessness",
+      "fainting",
+      "coughing blood",
+      "severe chest pain"
+    ],
+    "description": "A potentially life-threatening blockage in a lung artery, often caused by a blood clot that has travelled from a deep vein.",
+    "precautions": [
+      "Call emergency services immediately if suspected",
+      "Do not drive yourself if severely unwell",
+      "Follow hospital treatment and anticoagulant instructions",
+      "Discuss clot risk factors with a clinician",
+      "Do not delay emergency assessment"
+    ],
+    "diet": "Diet is not an acute treatment; follow medical advice, including any anticoagulant-related food guidance."
+  },
+  {
+    "disease": "Tuberculosis (TB)",
+    "specialist": "Pulmonologist / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "cough lasting weeks",
+      "fever",
+      "night sweats",
+      "weight loss",
+      "loss of appetite",
+      "blood-streaked sputum"
+    ],
+    "symptom_text": "cough lasting more than two weeks fever night sweats unexplained weight loss loss of appetite and sometimes blood in sputum",
+    "red_flags": [
+      "coughing significant blood",
+      "severe breathlessness",
+      "confusion",
+      "severe weakness"
+    ],
+    "description": "A bacterial infection caused by Mycobacterium tuberculosis, most often affecting the lungs and potentially spreading to other organs.",
+    "precautions": [
+      "Seek testing for a persistent cough or exposure",
+      "Follow public health and clinician guidance",
+      "Complete the full prescribed treatment",
+      "Use infection-control measures as advised",
+      "Do not stop TB medicines without medical advice"
+    ],
+    "diet": "Eat adequate nutritious meals and maintain hydration during treatment."
+  },
+  {
+    "disease": "Chronic Obstructive Pulmonary Disease (COPD)",
+    "specialist": "Pulmonologist",
+    "base_risk": "high",
+    "symptoms": [
+      "chronic cough",
+      "mucus production",
+      "shortness of breath",
+      "wheezing",
+      "frequent chest infections",
+      "reduced exercise tolerance"
+    ],
+    "symptom_text": "long-term cough with mucus progressive breathlessness wheezing frequent chest infections and reduced ability to exercise",
+    "red_flags": [
+      "severe or rapidly worsening breathlessness",
+      "blue lips",
+      "confusion",
+      "chest pain"
+    ],
+    "description": "A long-term lung disease that causes airflow limitation, commonly associated with exposure to tobacco smoke or other irritants.",
+    "precautions": [
+      "Stop smoking and avoid lung irritants",
+      "Use inhalers as prescribed",
+      "Keep recommended vaccinations up to date",
+      "Attend pulmonary rehabilitation if advised",
+      "Seek urgent care for severe flare-ups"
+    ],
+    "diet": "Eat balanced nutrient-dense meals and maintain hydration; discuss nutrition if weight changes occur."
+  },
+  {
+    "disease": "Obstructive Sleep Apnea",
+    "specialist": "Sleep Medicine Specialist / Pulmonologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "loud snoring",
+      "gasping during sleep",
+      "witnessed pauses in breathing",
+      "daytime sleepiness",
+      "morning headache",
+      "poor concentration"
+    ],
+    "symptom_text": "loud snoring pauses in breathing during sleep gasping daytime sleepiness morning headaches and poor concentration",
+    "red_flags": [
+      "dangerous sleepiness while driving",
+      "severe breathing difficulty while awake",
+      "chest pain"
+    ],
+    "description": "A sleep disorder in which the upper airway repeatedly narrows or closes during sleep, disrupting breathing.",
+    "precautions": [
+      "Arrange sleep assessment",
+      "Avoid alcohol and sedatives unless prescribed",
+      "Follow prescribed CPAP or other treatment",
+      "Avoid driving when sleepy",
+      "Discuss weight and nasal concerns with a clinician"
+    ],
+    "diet": "Maintain a balanced diet; weight management may help some people but does not replace treatment."
+  },
+  {
+    "disease": "Glaucoma",
+    "specialist": "Ophthalmologist",
+    "base_risk": "high",
+    "symptoms": [
+      "gradual peripheral vision loss",
+      "blurred vision",
+      "eye discomfort",
+      "halos around lights",
+      "headache"
+    ],
+    "symptom_text": "gradual loss of side vision blurred vision and sometimes eye discomfort halos around lights or headache",
+    "red_flags": [
+      "sudden severe eye pain",
+      "red eye with blurred vision",
+      "nausea with eye pain",
+      "sudden vision loss"
+    ],
+    "description": "A group of eye conditions that damage the optic nerve, often associated with elevated eye pressure.",
+    "precautions": [
+      "Arrange regular eye examinations",
+      "Use prescribed eye drops consistently",
+      "Do not stop treatment without advice",
+      "Seek emergency care for sudden painful vision changes",
+      "Inform the eye specialist about family history"
+    ],
+    "diet": "Eat a balanced diet; food cannot replace eye-pressure monitoring or prescribed treatment."
+  },
+  {
+    "disease": "Cataract",
+    "specialist": "Ophthalmologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "cloudy vision",
+      "blurred vision",
+      "glare sensitivity",
+      "faded colours",
+      "poor night vision",
+      "frequent prescription changes"
+    ],
+    "symptom_text": "gradually cloudy blurred vision glare sensitivity faded colours poor night vision and frequent changes in glasses prescription",
+    "red_flags": [
+      "sudden vision loss",
+      "sudden severe eye pain",
+      "new flashes or curtain-like shadow"
+    ],
+    "description": "Clouding of the eye's natural lens that commonly develops gradually and can interfere with vision.",
+    "precautions": [
+      "Arrange an eye examination",
+      "Use adequate lighting",
+      "Wear prescribed glasses",
+      "Protect eyes from injury and excess sunlight",
+      "Discuss surgery if vision affects daily activities"
+    ],
+    "diet": "Maintain a balanced diet rich in vegetables and fruits; diet does not reverse an established cataract."
+  },
+  {
+    "disease": "Otitis Media (Middle Ear Infection)",
+    "specialist": "ENT Specialist / Pediatrician",
+    "base_risk": "moderate",
+    "symptoms": [
+      "ear pain",
+      "fever",
+      "reduced hearing",
+      "ear fullness",
+      "irritability",
+      "fluid from ear"
+    ],
+    "symptom_text": "earache fever reduced hearing ear fullness irritability and sometimes fluid draining from the ear",
+    "red_flags": [
+      "swelling behind the ear",
+      "severe headache",
+      "stiff neck",
+      "facial weakness",
+      "very unwell appearance"
+    ],
+    "description": "An infection or inflammation in the space behind the eardrum, often following a respiratory infection.",
+    "precautions": [
+      "Seek assessment for severe or persistent pain",
+      "Use pain relief only as advised",
+      "Do not insert objects into the ear",
+      "Keep the ear dry if discharge is present",
+      "Follow prescribed treatment"
+    ],
+    "diet": "Maintain normal hydration and balanced meals; diet does not treat the ear infection."
+  },
+  {
+    "disease": "Otitis Externa (Swimmer's Ear)",
+    "specialist": "ENT Specialist",
+    "base_risk": "low",
+    "symptoms": [
+      "ear canal pain",
+      "itching in ear",
+      "pain when touching ear",
+      "ear discharge",
+      "temporary hearing reduction"
+    ],
+    "symptom_text": "itchy painful ear canal pain when touching or pulling the outer ear discharge and temporary muffled hearing",
+    "red_flags": [
+      "fever with spreading redness",
+      "severe pain",
+      "swelling around the ear",
+      "diabetes with worsening ear symptoms"
+    ],
+    "description": "Inflammation or infection of the outer ear canal, often associated with moisture or irritation.",
+    "precautions": [
+      "Keep the ear dry",
+      "Avoid cotton buds and scratching",
+      "Do not use ear drops unless appropriate and advised",
+      "Seek care for persistent pain or discharge",
+      "Follow prescribed ear-drop instructions"
+    ],
+    "diet": "No special diet is required; maintain normal hydration."
+  },
+  {
+    "disease": "Gout",
+    "specialist": "Rheumatologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "sudden joint pain",
+      "swollen joint",
+      "redness",
+      "warmth",
+      "tenderness",
+      "often big toe pain"
+    ],
+    "symptom_text": "sudden severe pain swelling redness warmth and tenderness in a joint often affecting the big toe",
+    "red_flags": [
+      "fever with a hot swollen joint",
+      "first episode of severe joint swelling",
+      "inability to bear weight",
+      "rapidly worsening pain"
+    ],
+    "description": "An inflammatory arthritis caused by urate crystal deposits in joints.",
+    "precautions": [
+      "Seek assessment for a first or severe attack",
+      "Take prescribed flare and prevention medicines",
+      "Rest and protect the painful joint",
+      "Discuss uric acid monitoring",
+      "Seek urgent care if infection is possible"
+    ],
+    "diet": "Stay hydrated and discuss limiting alcohol, sugary drinks and high-purine foods with a clinician."
+  },
+  {
+    "disease": "Rheumatoid Arthritis",
+    "specialist": "Rheumatologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "joint pain",
+      "joint swelling",
+      "morning stiffness",
+      "symmetrical joint symptoms",
+      "fatigue",
+      "reduced grip strength"
+    ],
+    "symptom_text": "persistent joint pain swelling and morning stiffness often affecting both hands or feet with fatigue and reduced grip strength",
+    "red_flags": [
+      "sudden hot swollen joint with fever",
+      "chest pain",
+      "severe shortness of breath",
+      "new eye pain or vision changes"
+    ],
+    "description": "A chronic autoimmune disease that causes inflammation of joints and can affect other organs.",
+    "precautions": [
+      "Arrange early rheumatology evaluation",
+      "Take disease-modifying medicines as prescribed",
+      "Attend monitoring appointments",
+      "Balance activity with rest",
+      "Discuss safe exercise and joint protection"
+    ],
+    "diet": "Follow a balanced Mediterranean-style eating pattern; diet complements but does not replace disease-modifying treatment."
+  },
+  {
+    "disease": "Osteoarthritis",
+    "specialist": "Orthopedic Specialist / Rheumatologist",
+    "base_risk": "low",
+    "symptoms": [
+      "joint pain with activity",
+      "stiffness after rest",
+      "reduced range of motion",
+      "joint tenderness",
+      "creaking sensation"
+    ],
+    "symptom_text": "joint pain that worsens with activity stiffness after rest reduced movement tenderness and creaking in the joint",
+    "red_flags": [
+      "sudden severe swelling",
+      "hot red joint with fever",
+      "inability to bear weight after injury",
+      "rapid loss of function"
+    ],
+    "description": "A common joint condition involving changes to cartilage and other joint tissues, causing pain and stiffness.",
+    "precautions": [
+      "Stay physically active with low-impact exercise",
+      "Discuss physiotherapy",
+      "Use pain treatments as advised",
+      "Consider supportive devices if recommended",
+      "Seek evaluation for sudden changes"
+    ],
+    "diet": "Maintain a balanced diet and healthy weight to reduce stress on weight-bearing joints."
+  },
+  {
+    "disease": "Osteoporosis",
+    "specialist": "Endocrinologist / Orthopedic Specialist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "often no early symptoms",
+      "fracture after minor fall",
+      "loss of height",
+      "stooped posture",
+      "back pain from spinal fracture"
+    ],
+    "symptom_text": "often no symptoms until a fracture occurs with possible loss of height stooped posture or sudden back pain",
+    "red_flags": [
+      "suspected hip fracture",
+      "sudden severe back pain after minor injury",
+      "inability to stand after a fall"
+    ],
+    "description": "A condition in which bones become less dense and more fragile, increasing the risk of fractures.",
+    "precautions": [
+      "Discuss bone-density testing when indicated",
+      "Use fall-prevention measures",
+      "Follow prescribed bone-protective treatment",
+      "Do weight-bearing exercise if safe",
+      "Review calcium and vitamin D needs with a clinician"
+    ],
+    "diet": "Ensure adequate calcium and vitamin D through food or supplements when advised."
+  },
+  {
+    "disease": "Fibromyalgia",
+    "specialist": "Rheumatologist / Pain Specialist",
+    "base_risk": "low",
+    "symptoms": [
+      "widespread pain",
+      "fatigue",
+      "unrefreshing sleep",
+      "brain fog",
+      "headaches",
+      "sensitivity to touch"
+    ],
+    "symptom_text": "widespread muscle and body pain fatigue unrefreshing sleep concentration difficulties headaches and sensitivity to touch",
+    "red_flags": [
+      "new focal weakness",
+      "fever with unexplained pain",
+      "sudden severe symptoms",
+      "new loss of bladder or bowel control"
+    ],
+    "description": "A chronic condition associated with widespread pain, fatigue, sleep disturbance and cognitive symptoms.",
+    "precautions": [
+      "Seek assessment to evaluate symptoms",
+      "Build activity gradually",
+      "Maintain regular sleep habits",
+      "Discuss pain management options",
+      "Use stress-management strategies"
+    ],
+    "diet": "Eat a balanced diet and maintain regular meals; no specific diet is proven to cure fibromyalgia."
+  },
+  {
+    "disease": "Parkinson's Disease",
+    "specialist": "Neurologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "resting tremor",
+      "slowness of movement",
+      "muscle stiffness",
+      "balance problems",
+      "small handwriting",
+      "reduced sense of smell"
+    ],
+    "symptom_text": "resting hand tremor slowness of movement muscle stiffness balance difficulty smaller handwriting and reduced sense of smell",
+    "red_flags": [
+      "sudden severe confusion",
+      "repeated falls with injury",
+      "sudden weakness or speech difficulty",
+      "difficulty swallowing or breathing"
+    ],
+    "description": "A progressive neurological disorder that affects movement due to loss of dopamine-producing brain cells.",
+    "precautions": [
+      "Arrange neurological assessment",
+      "Take medicines on schedule",
+      "Consider physiotherapy and occupational therapy",
+      "Use fall-prevention strategies",
+      "Discuss swallowing or speech changes"
+    ],
+    "diet": "Maintain adequate nutrition and hydration; coordinate protein timing with medication advice if relevant."
+  },
+  {
+    "disease": "Alzheimer's Disease",
+    "specialist": "Neurologist / Geriatrician",
+    "base_risk": "moderate",
+    "symptoms": [
+      "progressive memory loss",
+      "difficulty planning",
+      "confusion with time or place",
+      "language difficulty",
+      "misplacing objects",
+      "changes in judgment"
+    ],
+    "symptom_text": "gradual worsening memory loss difficulty planning confusion about time or place language problems and changes in judgment",
+    "red_flags": [
+      "sudden confusion",
+      "sudden weakness or speech changes",
+      "rapid change in alertness",
+      "new severe headache"
+    ],
+    "description": "A progressive brain disease and common cause of dementia that gradually affects memory, thinking and daily functioning.",
+    "precautions": [
+      "Arrange clinical assessment for memory changes",
+      "Review medicines and reversible causes",
+      "Maintain a safe routine",
+      "Support physical and social activity",
+      "Plan follow-up and caregiver support"
+    ],
+    "diet": "A balanced diet with vegetables, fruits, whole grains, legumes and healthy fats supports general health."
+  },
+  {
+    "disease": "Depression",
+    "specialist": "Psychiatrist / Clinical Psychologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "persistent low mood",
+      "loss of interest",
+      "sleep changes",
+      "appetite changes",
+      "low energy",
+      "difficulty concentrating",
+      "feelings of worthlessness"
+    ],
+    "symptom_text": "persistent sadness loss of interest sleep or appetite changes low energy difficulty concentrating guilt or hopelessness",
+    "red_flags": [
+      "thoughts of suicide or self-harm",
+      "inability to care for basic needs",
+      "psychosis",
+      "immediate danger to self or others"
+    ],
+    "description": "A mental health condition involving persistent low mood or loss of interest that affects daily functioning.",
+    "precautions": [
+      "Seek support from a qualified mental health professional",
+      "Talk with a trusted person",
+      "Follow prescribed therapy or medication",
+      "Maintain a manageable daily routine",
+      "Seek immediate help if at risk of self-harm"
+    ],
+    "diet": "Maintain regular balanced meals and hydration; nutrition supports health but is not a substitute for treatment."
+  },
+  {
+    "disease": "Generalized Anxiety Disorder",
+    "specialist": "Psychiatrist / Clinical Psychologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "excessive worry",
+      "restlessness",
+      "muscle tension",
+      "irritability",
+      "sleep difficulty",
+      "difficulty concentrating",
+      "fatigue"
+    ],
+    "symptom_text": "persistent excessive worry restlessness muscle tension irritability poor sleep difficulty concentrating and fatigue",
+    "red_flags": [
+      "thoughts of self-harm",
+      "inability to function safely",
+      "severe chest pain or breathing difficulty requiring medical assessment",
+      "sudden confusion"
+    ],
+    "description": "A mental health condition characterized by excessive and difficult-to-control worry across different areas of life.",
+    "precautions": [
+      "Consider assessment by a mental health professional",
+      "Practice evidence-based coping strategies",
+      "Maintain sleep and activity routines",
+      "Limit excess caffeine if it worsens symptoms",
+      "Follow prescribed treatment"
+    ],
+    "diet": "Eat regular balanced meals and moderate caffeine; food alone does not treat an anxiety disorder."
+  },
+  {
+    "disease": "Panic Disorder",
+    "specialist": "Psychiatrist / Clinical Psychologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "sudden intense fear",
+      "racing heart",
+      "sweating",
+      "trembling",
+      "shortness of breath",
+      "chest tightness",
+      "fear of losing control"
+    ],
+    "symptom_text": "recurrent sudden episodes of intense fear with racing heart sweating trembling breathlessness chest tightness and fear of losing control",
+    "red_flags": [
+      "new or severe chest pain",
+      "fainting",
+      "first episode with significant breathing difficulty",
+      "thoughts of self-harm"
+    ],
+    "description": "A condition involving recurrent unexpected panic attacks and ongoing concern or behavior changes related to future attacks.",
+    "precautions": [
+      "Seek assessment to rule out physical causes",
+      "Discuss cognitive behavioral therapy",
+      "Use prescribed treatment as directed",
+      "Practice grounding and breathing skills",
+      "Seek emergency help for new severe physical symptoms"
+    ],
+    "diet": "Maintain regular meals and consider reducing caffeine if it triggers symptoms."
+  },
+  {
+    "disease": "Iron Deficiency Anemia",
+    "specialist": "General Physician / Hematologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "fatigue",
+      "pale skin",
+      "dizziness",
+      "shortness of breath on exertion",
+      "brittle nails",
+      "craving ice"
+    ],
+    "symptom_text": "fatigue pale skin dizziness breathlessness on exertion brittle nails and sometimes craving ice",
+    "red_flags": [
+      "chest pain",
+      "fainting",
+      "severe breathlessness",
+      "very rapid heartbeat"
+    ],
+    "description": "Anemia caused by insufficient iron for healthy hemoglobin production, often due to blood loss or inadequate absorption or intake.",
+    "precautions": [
+      "Confirm with blood tests",
+      "Identify the cause of iron deficiency",
+      "Take iron only as prescribed",
+      "Follow up blood counts as advised",
+      "Seek care for signs of significant bleeding"
+    ],
+    "diet": "Include iron-rich foods such as beans, lentils, leafy greens and meat if eaten; pair plant iron with vitamin C."
+  },
+  {
+    "disease": "Vitamin B12 Deficiency",
+    "specialist": "General Physician / Hematologist / Neurologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "fatigue",
+      "tingling in hands or feet",
+      "numbness",
+      "balance problems",
+      "sore tongue",
+      "memory difficulty"
+    ],
+    "symptom_text": "fatigue tingling or numbness in hands and feet balance difficulty sore tongue and memory or concentration problems",
+    "red_flags": [
+      "new difficulty walking",
+      "progressive weakness",
+      "confusion",
+      "sudden neurological symptoms"
+    ],
+    "description": "A deficiency that can affect red blood cell production and the nervous system.",
+    "precautions": [
+      "Arrange blood testing",
+      "Discuss dietary and absorption causes",
+      "Take replacement treatment as prescribed",
+      "Do not delay evaluation of neurological symptoms",
+      "Attend follow-up testing"
+    ],
+    "diet": "Sources include animal foods and fortified foods; people with low intake or absorption problems may need prescribed supplementation."
+  },
+  {
+    "disease": "Vitamin D Deficiency",
+    "specialist": "General Physician / Endocrinologist",
+    "base_risk": "low",
+    "symptoms": [
+      "bone pain",
+      "muscle weakness",
+      "muscle aches",
+      "fatigue",
+      "difficulty climbing stairs"
+    ],
+    "symptom_text": "bone pain muscle aches muscle weakness fatigue and difficulty climbing stairs or rising from a chair",
+    "red_flags": [
+      "severe muscle spasms",
+      "seizures",
+      "confusion",
+      "suspected fracture"
+    ],
+    "description": "Low vitamin D can affect calcium balance, bone health and muscle function; symptoms may be absent or nonspecific.",
+    "precautions": [
+      "Discuss testing when clinically indicated",
+      "Use supplements only at advised doses",
+      "Review causes of low vitamin D",
+      "Follow up if symptoms persist",
+      "Seek care for severe symptoms"
+    ],
+    "diet": "Include vitamin-D-fortified foods and suitable dietary sources; discuss safe sunlight exposure and supplementation with a clinician."
+  },
+  {
+    "disease": "Hepatitis A",
+    "specialist": "Gastroenterologist / Infectious Disease Specialist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "fatigue",
+      "nausea",
+      "abdominal discomfort",
+      "loss of appetite",
+      "dark urine",
+      "jaundice",
+      "fever"
+    ],
+    "symptom_text": "fatigue nausea loss of appetite abdominal discomfort dark urine yellowing of eyes or skin and sometimes fever",
+    "red_flags": [
+      "persistent vomiting",
+      "confusion",
+      "severe abdominal pain",
+      "bleeding or unusual bruising"
+    ],
+    "description": "A viral liver infection usually spread through contaminated food or water; most people recover with supportive care.",
+    "precautions": [
+      "Seek medical assessment",
+      "Maintain hand and food hygiene",
+      "Avoid alcohol",
+      "Review medicines with a clinician",
+      "Follow public health advice and vaccination guidance"
+    ],
+    "diet": "Maintain hydration and small balanced meals; avoid alcohol during illness and follow clinician advice."
+  },
+  {
+    "disease": "Hepatitis B",
+    "specialist": "Gastroenterologist / Hepatologist",
+    "base_risk": "high",
+    "symptoms": [
+      "fatigue",
+      "nausea",
+      "abdominal pain",
+      "dark urine",
+      "jaundice",
+      "joint pain",
+      "sometimes no symptoms"
+    ],
+    "symptom_text": "fatigue nausea abdominal discomfort dark urine yellowing of eyes or skin joint pain or no noticeable symptoms",
+    "red_flags": [
+      "confusion",
+      "abdominal swelling",
+      "vomiting blood",
+      "black stools",
+      "severe jaundice"
+    ],
+    "description": "A viral infection of the liver that may be acute or chronic and can lead to long-term liver complications.",
+    "precautions": [
+      "Arrange testing and specialist follow-up",
+      "Discuss vaccination and prevention",
+      "Avoid sharing needles or personal items contaminated with blood",
+      "Avoid alcohol",
+      "Take antiviral treatment only as prescribed"
+    ],
+    "diet": "Eat a balanced diet and avoid alcohol; follow individualized advice if liver disease is present."
+  },
+  {
+    "disease": "Fatty Liver Disease (MASLD)",
+    "specialist": "Gastroenterologist / Hepatologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "often no symptoms",
+      "fatigue",
+      "mild right upper abdominal discomfort",
+      "abnormal liver tests"
+    ],
+    "symptom_text": "often no symptoms but may include fatigue mild discomfort in the upper right abdomen and abnormal liver blood tests",
+    "red_flags": [
+      "yellow skin or eyes",
+      "abdominal swelling",
+      "confusion",
+      "vomiting blood or black stools"
+    ],
+    "description": "A condition in which excess fat accumulates in the liver, often associated with metabolic risk factors.",
+    "precautions": [
+      "Discuss liver and metabolic assessment",
+      "Follow a sustainable activity plan",
+      "Manage diabetes cholesterol and blood pressure",
+      "Avoid or limit alcohol as advised",
+      "Attend recommended follow-up"
+    ],
+    "diet": "Choose a balanced eating pattern with vegetables, whole grains, legumes and unsaturated fats; reduce sugary drinks."
+  },
+  {
+    "disease": "Cholecystitis",
+    "specialist": "General Surgeon / Gastroenterologist",
+    "base_risk": "high",
+    "symptoms": [
+      "persistent right upper abdominal pain",
+      "fever",
+      "nausea",
+      "vomiting",
+      "tenderness after meals"
+    ],
+    "symptom_text": "persistent pain in the upper right abdomen often after meals fever nausea vomiting and abdominal tenderness",
+    "red_flags": [
+      "fever with severe abdominal pain",
+      "jaundice",
+      "persistent vomiting",
+      "confusion or fainting"
+    ],
+    "description": "Inflammation of the gallbladder, commonly caused by a gallstone blocking its outlet, requiring prompt medical assessment.",
+    "precautions": [
+      "Seek prompt medical care",
+      "Do not delay assessment for persistent pain",
+      "Follow hospital treatment advice",
+      "Avoid self-medicating severe abdominal pain",
+      "Follow post-treatment guidance"
+    ],
+    "diet": "During acute symptoms follow medical advice; longer-term dietary guidance depends on treatment and tolerance."
+  },
+  {
+    "disease": "Diverticulitis",
+    "specialist": "Gastroenterologist / General Surgeon",
+    "base_risk": "moderate",
+    "symptoms": [
+      "lower abdominal pain",
+      "fever",
+      "nausea",
+      "constipation",
+      "diarrhea",
+      "bloating"
+    ],
+    "symptom_text": "lower abdominal pain often on the left side fever nausea bloating constipation or diarrhea",
+    "red_flags": [
+      "severe or worsening abdominal pain",
+      "persistent vomiting",
+      "blood in stool",
+      "rigid abdomen or fainting"
+    ],
+    "description": "Inflammation or infection of small pouches in the wall of the colon.",
+    "precautions": [
+      "Arrange medical assessment for suspected diverticulitis",
+      "Follow prescribed treatment",
+      "Seek urgent care for severe symptoms",
+      "Discuss recurrence prevention",
+      "Do not start restrictive diets without advice"
+    ],
+    "diet": "Diet during an episode depends on severity and clinician advice; fibre guidance may be adjusted during recovery."
+  },
+  {
+    "disease": "Celiac Disease",
+    "specialist": "Gastroenterologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "chronic diarrhea",
+      "bloating",
+      "abdominal pain",
+      "weight loss",
+      "fatigue",
+      "iron deficiency",
+      "itchy blistering rash"
+    ],
+    "symptom_text": "chronic diarrhea bloating abdominal pain fatigue unexplained weight loss iron deficiency and sometimes itchy blistering rash",
+    "red_flags": [
+      "severe dehydration",
+      "blood in stool",
+      "rapid weight loss",
+      "persistent vomiting"
+    ],
+    "description": "An autoimmune condition in which eating gluten damages the small intestine in genetically susceptible people.",
+    "precautions": [
+      "Seek testing before starting a gluten-free diet",
+      "Follow up with a gastroenterologist",
+      "Avoid gluten only after appropriate evaluation and diagnosis",
+      "Check food labels",
+      "Monitor nutritional deficiencies"
+    ],
+    "diet": "After diagnosis, follow a strict gluten-free diet with dietitian guidance and maintain balanced nutrition."
+  },
+  {
+    "disease": "H. pylori Infection",
+    "specialist": "Gastroenterologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "upper abdominal discomfort",
+      "bloating",
+      "nausea",
+      "frequent burping",
+      "loss of appetite",
+      "indigestion"
+    ],
+    "symptom_text": "upper abdominal discomfort bloating nausea frequent burping loss of appetite and recurring indigestion",
+    "red_flags": [
+      "vomiting blood",
+      "black stools",
+      "unexplained weight loss",
+      "persistent vomiting"
+    ],
+    "description": "A bacterial infection of the stomach that can cause gastritis and peptic ulcers; some infected people have no symptoms.",
+    "precautions": [
+      "Discuss appropriate testing",
+      "Complete prescribed combination treatment",
+      "Attend confirmation testing if advised",
+      "Avoid unapproved antibiotic use",
+      "Seek care for bleeding symptoms"
+    ],
+    "diet": "Eat foods that are comfortable and balanced; diet alone does not eradicate the infection."
+  },
+  {
+    "disease": "Gastroesophageal Reflux in Children",
+    "specialist": "Pediatrician / Pediatric Gastroenterologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "recurrent regurgitation",
+      "vomiting",
+      "feeding difficulty",
+      "irritability during feeds",
+      "poor weight gain",
+      "cough"
+    ],
+    "symptom_text": "recurrent spit-up or regurgitation vomiting feeding difficulty irritability during feeds cough and poor weight gain",
+    "red_flags": [
+      "green or bloody vomit",
+      "breathing difficulty",
+      "dehydration",
+      "poor growth",
+      "projectile vomiting in a young infant"
+    ],
+    "description": "Reflux occurs when stomach contents flow back into the esophagus; persistent troublesome symptoms in children need assessment.",
+    "precautions": [
+      "Discuss persistent symptoms with a pediatrician",
+      "Follow safe infant sleep guidance",
+      "Do not use medicines without pediatric advice",
+      "Monitor feeding and growth",
+      "Seek urgent care for red flags"
+    ],
+    "diet": "Feeding changes should be guided by a pediatric clinician; do not thicken feeds or restrict foods without advice.",
+    "requires_any": [
+      "child",
+      "children",
+      "kid",
+      "kids",
+      "baby",
+      "babies",
+      "infant",
+      "toddler",
+      "son",
+      "daughter",
+      "newborn"
+    ]
+  },
+  {
+    "disease": "Measles",
+    "specialist": "Pediatrician / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "high fever",
+      "cough",
+      "runny nose",
+      "red watery eyes",
+      "rash",
+      "small white mouth spots"
+    ],
+    "symptom_text": "high fever cough runny nose red watery eyes and a spreading red rash sometimes preceded by small white spots in the mouth",
+    "red_flags": [
+      "difficulty breathing",
+      "confusion",
+      "seizures",
+      "dehydration",
+      "persistent high fever"
+    ],
+    "description": "A highly contagious viral illness that can cause serious complications, especially in young children and vulnerable people.",
+    "precautions": [
+      "Contact a healthcare provider before visiting a clinic",
+      "Isolate according to public health advice",
+      "Check vaccination status",
+      "Maintain hydration",
+      "Seek urgent care for complications"
+    ],
+    "diet": "Offer fluids and age-appropriate nutritious foods; follow medical advice for supportive care."
+  },
+  {
+    "disease": "Mumps",
+    "specialist": "General Physician / Infectious Disease Specialist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "swollen cheeks",
+      "jaw pain",
+      "fever",
+      "headache",
+      "muscle aches",
+      "pain while chewing"
+    ],
+    "symptom_text": "swelling near the jaw or cheeks fever headache muscle aches and pain while chewing or swallowing",
+    "red_flags": [
+      "severe headache with stiff neck",
+      "testicular pain or swelling",
+      "abdominal pain",
+      "confusion"
+    ],
+    "description": "A contagious viral infection that commonly causes painful swelling of the salivary glands near the jaw.",
+    "precautions": [
+      "Seek medical advice",
+      "Avoid close contact as advised",
+      "Maintain hand hygiene",
+      "Use supportive care as recommended",
+      "Check MMR vaccination status"
+    ],
+    "diet": "Choose soft foods and fluids; avoid acidic foods if they worsen salivary gland pain."
+  },
+  {
+    "disease": "Hand, Foot and Mouth Disease",
+    "specialist": "Pediatrician / General Physician",
+    "base_risk": "moderate",
+    "symptoms": [
+      "fever",
+      "mouth sores",
+      "sore throat",
+      "rash on hands",
+      "rash on feet",
+      "reduced appetite"
+    ],
+    "symptom_text": "fever sore throat painful mouth ulcers and rash or small blisters on the hands feet or buttocks",
+    "red_flags": [
+      "inability to drink",
+      "signs of dehydration",
+      "unusual sleepiness",
+      "severe headache or neck stiffness"
+    ],
+    "description": "A common contagious viral illness that causes mouth sores and a rash, especially in young children.",
+    "precautions": [
+      "Encourage fluids",
+      "Maintain hand hygiene",
+      "Avoid sharing utensils",
+      "Keep the child home as advised",
+      "Seek care if hydration is poor or symptoms worsen"
+    ],
+    "diet": "Offer cool fluids and soft non-acidic foods; avoid spicy or acidic foods that irritate mouth sores."
+  },
+  {
+    "disease": "Scarlet Fever",
+    "specialist": "General Physician / Pediatrician",
+    "base_risk": "moderate",
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "red rash",
+      "strawberry tongue",
+      "swollen neck glands",
+      "headache"
+    ],
+    "symptom_text": "fever sore throat swollen neck glands fine rough red rash and a red strawberry-like tongue",
+    "red_flags": [
+      "difficulty breathing or swallowing",
+      "dehydration",
+      "neck swelling",
+      "persistent high fever"
+    ],
+    "description": "A bacterial illness caused by group A Streptococcus that can occur with strep throat and a characteristic rash.",
+    "precautions": [
+      "Seek medical testing and assessment",
+      "Take prescribed antibiotics exactly as directed",
+      "Stay home until no longer contagious according to medical advice",
+      "Maintain hand hygiene",
+      "Seek care for worsening symptoms"
+    ],
+    "diet": "Choose soft foods and adequate fluids, especially if swallowing is painful."
+  },
+  {
+    "disease": "Diphtheria",
+    "specialist": "Emergency Medicine / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "neck swelling",
+      "difficulty swallowing",
+      "weakness",
+      "thick throat membrane"
+    ],
+    "symptom_text": "sore throat fever swollen neck glands difficulty swallowing weakness and a thick grey coating in the throat",
+    "red_flags": [
+      "difficulty breathing",
+      "neck swelling",
+      "heart rhythm symptoms",
+      "severe weakness"
+    ],
+    "description": "A serious bacterial infection that can produce a thick membrane in the throat and toxins affecting the heart and nerves.",
+    "precautions": [
+      "Seek emergency medical care if suspected",
+      "Avoid close contact and follow infection-control advice",
+      "Check vaccination status",
+      "Do not attempt to remove throat membrane",
+      "Follow specialist treatment"
+    ],
+    "diet": "Food is not a treatment; swallowing and nutrition support should be directed by the treating team."
+  },
+  {
+    "disease": "Whooping Cough (Pertussis)",
+    "specialist": "Pediatrician / Pulmonologist",
+    "base_risk": "high",
+    "symptoms": [
+      "severe coughing fits",
+      "whooping sound",
+      "vomiting after cough",
+      "runny nose",
+      "low fever",
+      "apnea in infants"
+    ],
+    "symptom_text": "repeated severe coughing spells sometimes followed by a whooping sound vomiting after coughing and runny nose",
+    "red_flags": [
+      "pauses in breathing",
+      "blue lips",
+      "difficulty breathing",
+      "poor feeding in infants"
+    ],
+    "description": "A contagious bacterial respiratory infection that causes prolonged coughing fits and can be especially dangerous for infants.",
+    "precautions": [
+      "Seek medical assessment",
+      "Follow prescribed antibiotics and isolation advice",
+      "Check vaccination status",
+      "Protect infants from exposure",
+      "Seek emergency care for breathing pauses"
+    ],
+    "diet": "Offer fluids and small meals as tolerated; infants with feeding difficulty need prompt medical advice."
+  },
+  {
+    "disease": "Leptospirosis",
+    "specialist": "Infectious Disease Specialist / General Physician",
+    "base_risk": "high",
+    "symptoms": [
+      "fever",
+      "headache",
+      "muscle pain",
+      "red eyes",
+      "nausea",
+      "vomiting",
+      "jaundice"
+    ],
+    "symptom_text": "fever severe muscle pain especially in calves headache red eyes nausea vomiting and sometimes jaundice after contaminated water exposure",
+    "red_flags": [
+      "jaundice",
+      "reduced urine",
+      "breathing difficulty",
+      "confusion",
+      "bleeding"
+    ],
+    "description": "A bacterial infection spread through water or soil contaminated with infected animal urine, with risk increased after flooding.",
+    "precautions": [
+      "Seek prompt medical evaluation after possible exposure",
+      "Tell the clinician about floodwater or animal exposure",
+      "Avoid contact with potentially contaminated water",
+      "Follow prescribed treatment",
+      "Seek urgent care for warning signs"
+    ],
+    "diet": "Maintain hydration as advised; severe illness may require hospital-based fluid and nutrition management."
+  },
+  {
+    "disease": "Chikungunya",
+    "specialist": "General Physician / Infectious Disease Specialist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "fever",
+      "severe joint pain",
+      "joint swelling",
+      "muscle pain",
+      "headache",
+      "rash",
+      "fatigue"
+    ],
+    "symptom_text": "sudden fever severe joint pain and swelling muscle pain headache rash and fatigue after mosquito exposure",
+    "red_flags": [
+      "persistent vomiting",
+      "severe abdominal pain",
+      "bleeding",
+      "confusion",
+      "difficulty breathing"
+    ],
+    "description": "A mosquito-borne viral infection that often causes fever and marked joint pain, which may persist after the acute illness.",
+    "precautions": [
+      "Seek medical assessment",
+      "Rest and maintain hydration",
+      "Use only clinician-approved fever relief",
+      "Avoid mosquito bites",
+      "Seek urgent care for warning signs"
+    ],
+    "diet": "Drink fluids and eat balanced, easy-to-tolerate meals; no food is proven to cure the infection."
+  },
+  {
+    "disease": "Japanese Encephalitis",
+    "specialist": "Neurologist / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "fever",
+      "headache",
+      "vomiting",
+      "confusion",
+      "seizures",
+      "neck stiffness",
+      "weakness"
+    ],
+    "symptom_text": "fever headache vomiting confusion neck stiffness seizures or weakness after possible mosquito exposure in an endemic area",
+    "red_flags": [
+      "seizures",
+      "altered consciousness",
+      "neck stiffness",
+      "severe headache",
+      "breathing difficulty"
+    ],
+    "description": "A mosquito-borne viral infection that can cause inflammation of the brain and requires urgent hospital care when neurological symptoms occur.",
+    "precautions": [
+      "Seek emergency care for neurological symptoms",
+      "Follow mosquito-bite prevention measures",
+      "Check vaccination recommendations for travel or residence",
+      "Do not delay assessment",
+      "Follow specialist care"
+    ],
+    "diet": "There is no dietary treatment; hospital care may be required."
+  },
+  {
+    "disease": "Rabies Exposure",
+    "specialist": "Emergency Medicine / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "animal bite or scratch",
+      "saliva exposure to broken skin",
+      "tingling at wound site",
+      "fever after exposure",
+      "difficulty swallowing in disease"
+    ],
+    "symptom_text": "recent bite or scratch from a potentially rabid animal or saliva contact with broken skin or mucous membranes",
+    "red_flags": [
+      "any potentially rabies-exposing bite or scratch",
+      "difficulty swallowing",
+      "hydrophobia",
+      "confusion"
+    ],
+    "description": "Rabies is a nearly always fatal viral disease after symptoms begin, but prompt post-exposure treatment can prevent disease.",
+    "precautions": [
+      "Wash the wound immediately with soap and running water for 15 minutes",
+      "Seek urgent medical care for rabies post-exposure assessment",
+      "Do not wait for symptoms",
+      "Follow vaccine and immunoglobulin advice",
+      "Report and assess the animal according to local guidance"
+    ],
+    "diet": "Diet does not prevent or treat rabies; urgent wound care and post-exposure prophylaxis are essential."
+  },
+  {
+    "disease": "Tetanus",
+    "specialist": "Emergency Medicine / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "jaw stiffness",
+      "muscle spasms",
+      "difficulty swallowing",
+      "neck stiffness",
+      "painful muscle rigidity"
+    ],
+    "symptom_text": "jaw stiffness lockjaw painful muscle spasms difficulty swallowing and muscle rigidity after a wound or injury",
+    "red_flags": [
+      "jaw locking",
+      "breathing difficulty",
+      "severe muscle spasms",
+      "recent dirty wound with incomplete vaccination"
+    ],
+    "description": "A serious toxin-mediated disease caused by bacteria entering the body through a wound; it is preventable through vaccination and wound care.",
+    "precautions": [
+      "Seek medical assessment for contaminated wounds",
+      "Check tetanus vaccination status",
+      "Get wound cleaning and prophylaxis as advised",
+      "Seek emergency care for spasms or jaw stiffness",
+      "Do not wait for symptoms after a high-risk wound"
+    ],
+    "diet": "No dietary treatment is effective; severe cases require urgent hospital care."
+  },
+  {
+    "disease": "Sepsis",
+    "specialist": "Emergency Medicine / Critical Care",
+    "base_risk": "high",
+    "symptoms": [
+      "fever or low temperature",
+      "rapid heartbeat",
+      "rapid breathing",
+      "confusion",
+      "severe weakness",
+      "reduced urine"
+    ],
+    "symptom_text": "suspected infection with fever or low temperature rapid heartbeat rapid breathing confusion severe weakness or reduced urination",
+    "red_flags": [
+      "confusion or difficulty waking",
+      "severe breathlessness",
+      "cold clammy skin",
+      "fainting",
+      "very little urine"
+    ],
+    "description": "A life-threatening response to infection that can cause organ dysfunction and requires immediate medical treatment.",
+    "precautions": [
+      "Call emergency services if sepsis is suspected",
+      "Do not delay hospital assessment",
+      "Tell clinicians about possible infection and recent treatments",
+      "Follow prescribed treatment",
+      "Monitor for rapid deterioration"
+    ],
+    "diet": "Diet is not an acute treatment; urgent hospital assessment and treatment are essential."
+  },
+  {
+    "disease": "Heat Exhaustion",
+    "specialist": "Emergency Medicine / General Physician",
+    "base_risk": "moderate",
+    "symptoms": [
+      "heavy sweating",
+      "weakness",
+      "dizziness",
+      "headache",
+      "nausea",
+      "muscle cramps",
+      "cool clammy skin"
+    ],
+    "symptom_text": "heavy sweating weakness dizziness headache nausea muscle cramps and cool clammy skin after heat exposure",
+    "red_flags": [
+      "confusion",
+      "collapse",
+      "seizures",
+      "very high body temperature",
+      "hot skin with altered mental state"
+    ],
+    "description": "A heat-related illness caused by excessive loss of water and salt through sweating.",
+    "precautions": [
+      "Move to a cool or shaded place",
+      "Loosen excess clothing",
+      "Cool the body with wet cloths or a fan",
+      "Sip fluids if fully alert and able to swallow",
+      "Seek medical help if symptoms persist or worsen"
+    ],
+    "diet": "Use water or an oral rehydration drink as appropriate; do not give fluids by mouth to someone confused or unconscious."
+  },
+  {
+    "disease": "Heat Stroke",
+    "specialist": "Emergency Medicine / Critical Care",
+    "base_risk": "high",
+    "symptoms": [
+      "very high body temperature",
+      "confusion",
+      "altered behavior",
+      "collapse",
+      "seizures",
+      "hot skin"
+    ],
+    "symptom_text": "heat exposure followed by very high body temperature confusion altered behavior collapse seizures or loss of consciousness",
+    "red_flags": [
+      "any confusion or collapse after heat exposure",
+      "seizures",
+      "loss of consciousness",
+      "very high body temperature"
+    ],
+    "description": "A life-threatening heat emergency in which the body's temperature regulation fails and the brain and organs may be damaged.",
+    "precautions": [
+      "Call emergency services immediately",
+      "Begin rapid external cooling while waiting for help",
+      "Move to shade or a cool area",
+      "Do not give fluids to an unconscious or confused person",
+      "Do not delay transport for cooling measures"
+    ],
+    "diet": "Do not rely on drinks or food; emergency cooling and medical treatment are essential."
+  },
+  {
+    "disease": "Dehydration",
+    "specialist": "General Physician / Emergency Medicine",
+    "base_risk": "moderate",
+    "symptoms": [
+      "thirst",
+      "dry mouth",
+      "dark urine",
+      "reduced urination",
+      "dizziness",
+      "fatigue"
+    ],
+    "symptom_text": "thirst dry mouth dark urine reduced urination dizziness fatigue and weakness after inadequate fluid intake or fluid loss",
+    "red_flags": [
+      "confusion",
+      "fainting",
+      "very little or no urine",
+      "inability to keep fluids down",
+      "rapid breathing"
+    ],
+    "description": "A condition in which the body loses more fluid than it takes in, affecting normal function.",
+    "precautions": [
+      "Take frequent small sips of fluid if alert",
+      "Use ORS for significant fluid loss when appropriate",
+      "Address vomiting or diarrhea causes",
+      "Seek care if symptoms are severe",
+      "Monitor urine output"
+    ],
+    "diet": "Use water and oral rehydration solution as appropriate; severe dehydration may require intravenous fluids."
+  },
+  {
+    "disease": "Hypoglycemia (Low Blood Sugar)",
+    "specialist": "Endocrinologist / General Physician",
+    "base_risk": "high",
+    "symptoms": [
+      "sweating",
+      "shaking",
+      "hunger",
+      "palpitations",
+      "dizziness",
+      "confusion",
+      "weakness"
+    ],
+    "symptom_text": "sudden sweating shaking hunger palpitations dizziness weakness and confusion especially in someone using diabetes medication",
+    "red_flags": [
+      "seizures",
+      "loss of consciousness",
+      "inability to swallow safely",
+      "persistent confusion"
+    ],
+    "description": "A low blood glucose level that can occur particularly in people using insulin or certain diabetes medicines.",
+    "precautions": [
+      "Check blood glucose if possible",
+      "If awake and able to swallow, follow the prescribed low-glucose treatment plan",
+      "Recheck glucose as directed",
+      "Do not give food or drink to an unconscious person",
+      "Seek emergency help for severe symptoms"
+    ],
+    "diet": "Follow an individualized diabetes meal and medication plan; do not skip meals when advised against it."
+  },
+  {
+    "disease": "Hyperthyroidism",
+    "specialist": "Endocrinologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "rapid heartbeat",
+      "weight loss",
+      "heat intolerance",
+      "tremor",
+      "anxiety",
+      "frequent bowel movements",
+      "sweating"
+    ],
+    "symptom_text": "unexplained weight loss rapid heartbeat heat intolerance hand tremor anxiety sweating and frequent bowel movements",
+    "red_flags": [
+      "very rapid heartbeat with fever",
+      "chest pain",
+      "confusion",
+      "severe vomiting or diarrhea"
+    ],
+    "description": "An overactive thyroid gland produces excess thyroid hormone, speeding up many body functions.",
+    "precautions": [
+      "Arrange thyroid function testing",
+      "Take prescribed treatment consistently",
+      "Attend monitoring appointments",
+      "Discuss supplements and medicines with a clinician",
+      "Seek urgent care for severe symptoms"
+    ],
+    "diet": "Maintain a balanced diet; avoid excess iodine supplements unless specifically prescribed."
+  },
+  {
+    "disease": "Cushing's Syndrome",
+    "specialist": "Endocrinologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "central weight gain",
+      "rounded face",
+      "easy bruising",
+      "purple stretch marks",
+      "muscle weakness",
+      "high blood pressure"
+    ],
+    "symptom_text": "weight gain around the trunk rounded face easy bruising purple stretch marks muscle weakness and high blood pressure",
+    "red_flags": [
+      "severe infection",
+      "confusion",
+      "chest pain",
+      "sudden severe weakness"
+    ],
+    "description": "A condition caused by prolonged exposure to high cortisol levels, sometimes related to long-term steroid medication use.",
+    "precautions": [
+      "Seek endocrine evaluation",
+      "Do not stop long-term steroid medicines suddenly",
+      "Review all steroid medicines with a clinician",
+      "Monitor blood pressure and blood sugar",
+      "Follow the treatment plan"
+    ],
+    "diet": "Use a balanced diet and follow clinician advice for blood pressure, glucose and bone health."
+  },
+  {
+    "disease": "Glomerulonephritis",
+    "specialist": "Nephrologist",
+    "base_risk": "high",
+    "symptoms": [
+      "blood in urine",
+      "foamy urine",
+      "facial swelling",
+      "leg swelling",
+      "reduced urine",
+      "high blood pressure"
+    ],
+    "symptom_text": "dark or bloody urine foamy urine swelling around the face or legs reduced urination and high blood pressure",
+    "red_flags": [
+      "very little urine",
+      "severe breathlessness",
+      "rapid swelling",
+      "confusion",
+      "severe high blood pressure symptoms"
+    ],
+    "description": "Inflammation of the kidney's filtering units, which can impair filtration and cause blood or protein in urine.",
+    "precautions": [
+      "Seek prompt kidney assessment",
+      "Arrange urine and kidney function tests",
+      "Monitor blood pressure as advised",
+      "Avoid unapproved medicines or supplements",
+      "Follow nephrology guidance"
+    ],
+    "diet": "Dietary changes depend on kidney function and blood tests; follow individualized advice."
+  },
+  {
+    "disease": "Preeclampsia",
+    "specialist": "Obstetrician / Maternal-Fetal Medicine Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "high blood pressure during pregnancy",
+      "severe headache",
+      "visual changes",
+      "upper abdominal pain",
+      "sudden swelling",
+      "nausea"
+    ],
+    "symptom_text": "pregnancy after 20 weeks with high blood pressure severe headache visual changes upper abdominal pain or sudden swelling",
+    "red_flags": [
+      "severe headache",
+      "vision changes",
+      "severe upper abdominal pain",
+      "seizure",
+      "breathing difficulty"
+    ],
+    "description": "A pregnancy complication involving high blood pressure and possible organ involvement that can threaten both pregnant person and baby.",
+    "precautions": [
+      "Seek immediate obstetric assessment for warning symptoms",
+      "Attend all antenatal appointments",
+      "Monitor blood pressure as advised",
+      "Follow the obstetric care plan",
+      "Call emergency services for seizure or severe symptoms"
+    ],
+    "diet": "Follow pregnancy nutrition and fluid advice from the obstetric team; diet does not treat preeclampsia.",
+    "requires_any": [
+      "pregnant",
+      "pregnancy",
+      "expecting",
+      "trimester"
+    ]
+  },
+  {
+    "disease": "Ectopic Pregnancy",
+    "specialist": "Emergency Medicine / Gynecologist",
+    "base_risk": "high",
+    "symptoms": [
+      "missed period",
+      "one-sided pelvic pain",
+      "vaginal bleeding",
+      "shoulder tip pain",
+      "dizziness",
+      "positive pregnancy test"
+    ],
+    "symptom_text": "possible pregnancy with one-sided pelvic pain vaginal bleeding shoulder tip pain dizziness or faintness",
+    "red_flags": [
+      "severe abdominal pain",
+      "fainting or collapse",
+      "shoulder tip pain with pregnancy",
+      "heavy bleeding"
+    ],
+    "description": "A pregnancy that implants outside the uterus, commonly in a fallopian tube, and can cause life-threatening internal bleeding.",
+    "precautions": [
+      "Seek urgent medical assessment if suspected",
+      "Do not wait for symptoms to worsen",
+      "Call emergency services for collapse or severe pain",
+      "Follow ultrasound and blood test advice",
+      "Follow specialist treatment"
+    ],
+    "diet": "There is no dietary treatment; urgent medical assessment is essential."
+  },
+  {
+    "disease": "Gestational Diabetes",
+    "specialist": "Obstetrician / Endocrinologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "increased thirst",
+      "frequent urination",
+      "fatigue",
+      "blurred vision"
+    ],
+    "symptom_text": "often no symptoms during pregnancy but may include increased thirst frequent urination fatigue and blurred vision",
+    "red_flags": [
+      "vomiting with dehydration",
+      "confusion",
+      "severe weakness",
+      "very high blood glucose readings as defined by care team"
+    ],
+    "description": "High blood glucose first recognized during pregnancy, which requires monitoring to reduce risks to parent and baby.",
+    "precautions": [
+      "Complete recommended pregnancy glucose screening",
+      "Monitor glucose as instructed",
+      "Attend antenatal follow-ups",
+      "Follow individualized nutrition and activity advice",
+      "Use medication if prescribed"
+    ],
+    "diet": "Follow a pregnancy-safe meal plan with balanced carbohydrates, fibre and protein as advised by the care team.",
+    "requires_any": [
+      "pregnant",
+      "pregnancy",
+      "expecting",
+      "trimester"
+    ]
+  },
+  {
+    "disease": "Prostate Cancer",
+    "specialist": "Urologist / Oncologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "urinary frequency",
+      "weak urine stream",
+      "blood in urine",
+      "blood in semen",
+      "bone pain in advanced disease"
+    ],
+    "symptom_text": "often no early symptoms but may include urinary frequency weak stream blood in urine or semen and persistent bone pain",
+    "red_flags": [
+      "inability to urinate",
+      "visible blood in urine",
+      "new severe back pain with leg weakness",
+      "unexplained weight loss"
+    ],
+    "description": "A cancer that develops in the prostate gland; symptoms may be absent in early stages and urinary symptoms have many possible causes.",
+    "precautions": [
+      "Discuss screening based on age and risk",
+      "Seek assessment for persistent urinary symptoms",
+      "Follow diagnostic testing advice",
+      "Discuss treatment options with specialists",
+      "Do not assume urinary symptoms mean cancer"
+    ],
+    "diet": "Maintain a balanced diet; no food or supplement has been shown to cure prostate cancer."
+  },
+  {
+    "disease": "Breast Cancer",
+    "specialist": "Breast Surgeon / Oncologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "new breast lump",
+      "change in breast shape",
+      "nipple discharge",
+      "nipple inversion",
+      "skin dimpling",
+      "underarm lump"
+    ],
+    "symptom_text": "new breast or underarm lump change in breast shape skin dimpling nipple inversion or unusual nipple discharge",
+    "red_flags": [
+      "rapidly enlarging lump",
+      "bloody nipple discharge",
+      "red swollen breast with fever",
+      "skin ulceration"
+    ],
+    "description": "A cancer that develops in breast tissue; many breast changes are benign but new or persistent changes need assessment.",
+    "precautions": [
+      "Arrange clinical assessment for a new breast change",
+      "Follow age- and risk-appropriate screening guidance",
+      "Do not delay evaluation of a lump",
+      "Discuss family history with a clinician",
+      "Follow specialist investigations"
+    ],
+    "diet": "Eat a balanced diet; nutrition supports general health but does not diagnose or treat breast cancer."
+  },
+  {
+    "disease": "Cervical Cancer",
+    "specialist": "Gynecologist / Gynecologic Oncologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "bleeding after intercourse",
+      "bleeding between periods",
+      "postmenopausal bleeding",
+      "unusual vaginal discharge",
+      "pelvic pain"
+    ],
+    "symptom_text": "bleeding after intercourse bleeding between periods postmenopausal bleeding unusual vaginal discharge or persistent pelvic pain",
+    "red_flags": [
+      "heavy vaginal bleeding",
+      "severe pelvic pain",
+      "fainting",
+      "postmenopausal bleeding"
+    ],
+    "description": "A cancer of the cervix, often associated with persistent infection by high-risk human papillomavirus types.",
+    "precautions": [
+      "Attend recommended cervical screening",
+      "Discuss HPV vaccination",
+      "Seek assessment for unusual bleeding",
+      "Follow up abnormal screening results",
+      "Practice safer sex"
+    ],
+    "diet": "Maintain a balanced diet; no diet replaces HPV vaccination, screening or medical treatment."
+  },
+  {
+    "disease": "Colorectal Cancer",
+    "specialist": "Gastroenterologist / Surgical Oncologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "change in bowel habits",
+      "blood in stool",
+      "persistent abdominal discomfort",
+      "unexplained weight loss",
+      "fatigue",
+      "iron deficiency anemia"
+    ],
+    "symptom_text": "persistent change in bowel habits blood in stool abdominal discomfort unexplained weight loss fatigue or iron deficiency",
+    "red_flags": [
+      "heavy rectal bleeding",
+      "severe abdominal pain with vomiting",
+      "black stools with fainting",
+      "inability to pass stool or gas"
+    ],
+    "description": "Cancer arising in the colon or rectum; symptoms can overlap with common digestive conditions and require appropriate investigation.",
+    "precautions": [
+      "Seek evaluation for persistent bowel changes or bleeding",
+      "Follow age- and risk-based screening guidance",
+      "Discuss family history",
+      "Complete recommended investigations",
+      "Do not assume bleeding is harmless"
+    ],
+    "diet": "A balanced fibre-rich diet supports general bowel health but does not replace screening or treatment."
+  },
+  {
+    "disease": "Skin Cancer",
+    "specialist": "Dermatologist / Surgical Oncologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "changing mole",
+      "asymmetric mole",
+      "irregular border",
+      "multiple colours",
+      "growing skin lesion",
+      "non-healing sore"
+    ],
+    "symptom_text": "new or changing mole asymmetry irregular border multiple colours growth or a sore that does not heal",
+    "red_flags": [
+      "rapidly growing lesion",
+      "spontaneous bleeding",
+      "non-healing ulcer",
+      "new lesion changing quickly"
+    ],
+    "description": "Abnormal growth of skin cells, often related to ultraviolet exposure; early assessment of changing lesions is important.",
+    "precautions": [
+      "Arrange dermatology assessment for changing lesions",
+      "Use broad-spectrum sun protection",
+      "Avoid tanning beds",
+      "Wear protective clothing",
+      "Perform regular skin awareness checks"
+    ],
+    "diet": "Eat a balanced diet; no food or supplement can prevent or treat skin cancer on its own."
+  },
+  {
+    "disease": "Leukemia",
+    "specialist": "Hematologist / Oncologist",
+    "base_risk": "high",
+    "symptoms": [
+      "persistent fatigue",
+      "frequent infections",
+      "easy bruising",
+      "unusual bleeding",
+      "fever",
+      "bone pain",
+      "swollen lymph nodes"
+    ],
+    "symptom_text": "persistent fatigue frequent infections easy bruising unusual bleeding fever bone pain and swollen lymph nodes",
+    "red_flags": [
+      "uncontrolled bleeding",
+      "severe breathlessness",
+      "high fever with severe weakness",
+      "confusion"
+    ],
+    "description": "A group of cancers affecting blood-forming tissues and leading to abnormal production of blood cells.",
+    "precautions": [
+      "Seek prompt medical assessment for persistent symptoms",
+      "Arrange blood tests as advised",
+      "Avoid self-medicating unexplained fever",
+      "Follow hematology guidance",
+      "Seek urgent care for severe bleeding or infection"
+    ],
+    "diet": "Maintain adequate nutrition and follow oncology diet guidance; diet does not treat leukemia."
+  },
+  {
+    "disease": "Lymphoma",
+    "specialist": "Hematologist / Oncologist",
+    "base_risk": "moderate",
+    "symptoms": [
+      "painless swollen lymph nodes",
+      "fever",
+      "night sweats",
+      "unexplained weight loss",
+      "fatigue",
+      "itching"
+    ],
+    "symptom_text": "persistent painless swollen lymph nodes unexplained fever night sweats weight loss fatigue and itching",
+    "red_flags": [
+      "rapidly enlarging swelling",
+      "severe breathlessness",
+      "chest pressure",
+      "persistent high fever"
+    ],
+    "description": "A cancer of the lymphatic system that can cause enlarged lymph nodes and systemic symptoms.",
+    "precautions": [
+      "Arrange medical assessment for persistent lymph node swelling",
+      "Follow recommended investigations",
+      "Discuss unexplained weight loss or night sweats",
+      "Attend specialist follow-up",
+      "Seek urgent care for breathing difficulty"
+    ],
+    "diet": "Eat a balanced diet and maintain hydration; nutrition support may be needed during treatment."
+  },
+  {
+    "disease": "Appendicitis in Children",
+    "specialist": "Pediatrician / Pediatric Surgeon",
+    "base_risk": "high",
+    "symptoms": [
+      "abdominal pain",
+      "loss of appetite",
+      "nausea",
+      "vomiting",
+      "fever",
+      "pain with movement"
+    ],
+    "symptom_text": "child with worsening abdominal pain often moving to the lower right side loss of appetite nausea vomiting and fever",
+    "red_flags": [
+      "severe or worsening abdominal pain",
+      "repeated vomiting",
+      "rigid abdomen",
+      "child unusually sleepy or difficult to wake"
+    ],
+    "description": "Inflammation of the appendix in a child, which can progress quickly and requires urgent assessment.",
+    "precautions": [
+      "Seek urgent pediatric assessment",
+      "Do not give laxatives",
+      "Do not delay for home remedies",
+      "Follow emergency department instructions",
+      "Avoid food or drink if directed by the treating team"
+    ],
+    "diet": "There is no dietary treatment; follow urgent medical advice.",
+    "requires_any": [
+      "child",
+      "children",
+      "kid",
+      "kids",
+      "baby",
+      "babies",
+      "infant",
+      "toddler",
+      "son",
+      "daughter",
+      "newborn"
+    ]
+  },
+  {
+    "disease": "Dengue Warning Syndrome / Severe Dengue",
+    "specialist": "Emergency Medicine / Infectious Disease Specialist",
+    "base_risk": "high",
+    "symptoms": [
+      "severe abdominal pain",
+      "persistent vomiting",
+      "bleeding",
+      "marked lethargy",
+      "restlessness",
+      "fluid accumulation"
+    ],
+    "symptom_text": "known or suspected dengue with severe abdominal pain persistent vomiting bleeding marked lethargy restlessness or fluid accumulation",
+    "red_flags": [
+      "severe abdominal pain",
+      "persistent vomiting",
+      "bleeding",
+      "difficulty breathing",
+      "cold clammy skin or fainting"
+    ],
+    "description": "A potentially life-threatening progression of dengue that can involve plasma leakage, bleeding or organ impairment.",
+    "precautions": [
+      "Seek emergency hospital care immediately",
+      "Do not take aspirin or ibuprofen unless specifically directed",
+      "Avoid self-treatment with herbal products",
+      "Follow clinician-directed fluid monitoring",
+      "Do not delay care when warning signs appear"
+    ],
+    "diet": "Fluid management must be guided by the treating team; do not rely on food or supplements."
   }
 ]

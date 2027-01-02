@@ -8,6 +8,14 @@ class AppUserSerializer(serializers.ModelSerializer):
         fields = ["id", "name", "email", "password", "age", "gender", "created_at"]
         extra_kwargs = {"password": {"write_only": True}}
 
+    def validate_email(self, value):
+        # Store emails in lowercase so login matches however the user typed it
+        # (phones often capitalise the first letter).
+        email = value.strip().lower()
+        if AppUser.objects.filter(email__iexact=email).exists():
+            raise serializers.ValidationError("An account with this email already exists.")
+        return email
+
     def create(self, validated_data):
         raw = validated_data.pop("password")
         user = AppUser(**validated_data)

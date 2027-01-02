@@ -59,9 +59,9 @@ def register_user(request):
 def login_user(request):
     email = (request.data.get("email") or "").strip().lower()
     password = request.data.get("password") or ""
-    try:
-        user = AppUser.objects.get(email=email)
-    except AppUser.DoesNotExist:
+    # Case-insensitive, so accounts registered with capital letters still work.
+    user = AppUser.objects.filter(email__iexact=email).first()
+    if user is None:
         return Response({"error": "Invalid email or password."},
                         status=status.HTTP_401_UNAUTHORIZED)
     if not user.check_password(password):

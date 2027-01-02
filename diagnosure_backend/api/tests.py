@@ -187,6 +187,22 @@ class APITests(TestCase):
         self.assertTrue(r.json()["token"])
         self.assertEqual(self.post("/api/login/", {"email": "cara@example.test", "password": "nope"}).status_code, 401)
 
+    def test_email_case_does_not_matter(self):
+        # Registered with a capital letter (as phone keyboards do), logs in lowercase.
+        r = self.post("/api/user/", {"name": "Dev", "email": " Dev@Example.test", "password": "pw-123456"})
+        self.assertEqual(r.status_code, 201)
+        self.assertEqual(r.json()["email"], "dev@example.test")
+        self.assertEqual(self.post("/api/login/", {"email": "dev@example.test", "password": "pw-123456"}).status_code, 200)
+        # The same address in another case is not a second account.
+        r = self.post("/api/user/", {"name": "Dev", "email": "DEV@example.test", "password": "pw-123456"})
+        self.assertEqual(r.status_code, 400)
+
+    def test_old_mixed_case_account_can_still_log_in(self):
+        user = AppUser(name="Old", email="Old.User@Example.test")
+        user.set_password("pw-123456")
+        user.save()
+        self.assertEqual(self.post("/api/login/", {"email": "old.user@example.test", "password": "pw-123456"}).status_code, 200)
+
     def test_reports_need_a_token_and_only_show_your_own(self):
         url = f"/api/reports/{self.alice.id}/"
         self.assertEqual(self.client.get(url).status_code, 401)
